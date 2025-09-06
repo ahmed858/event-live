@@ -26,11 +26,11 @@ function App() {
     <div className="min-h-screen bg-white">
       <Navbar />
       <Hero />
-      <Services />
+      {/* <Services />
       <Portfolio />
       <Process />
       <VideoHighlights />
-      <Testimonials />
+      <Testimonials /> */}
       <Contact />
       <Footer />
     </div>

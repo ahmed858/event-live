@@ -1,10 +1,11 @@
-"use client"
-import { motion } from "framer-motion"
-import { Play, ArrowLeft } from "lucide-react"
-import { useTranslation } from "react-i18next"
+"use client";
+import CountUp from "@/components/ui/count-up";
+import { motion } from "framer-motion";
+import { Play, ArrowLeft } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 const Hero = () => {
-  const { t } = useTranslation()
+  const { t } = useTranslation();
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -15,7 +16,7 @@ const Hero = () => {
         delayChildren: 0.2,
       },
     },
-  }
+  };
 
   const itemVariants = {
     hidden: { opacity: 0, y: 30 },
@@ -27,23 +28,29 @@ const Hero = () => {
         ease: "easeOut",
       },
     },
-  }
+  };
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section
+      id="home"
+      className="relative sm:min-h-screen flex items-center justify-center overflow-hidden"
+    >
       {/* Background Video/Image */}
-      <div className="absolute inset-0 z-0">
-        <div className="absolute inset-0 bg-gradient-to-br from-[#0A1D37]/90 via-[#0A1D37]/80 to-[#0A1D37]/70 z-10"></div>
+      <div className="absolute inset-0 z-0 w-full h-full">
+        <div className="absolute inset-0 bg-gradient-to-br from-[#0A1D37]/90 via-[#0A1D37]/80 to-[#0A1D37]/70 z-10 w-full h-full"></div>
         <img
           src="/professional-event-photography-setup-with-cameras-.jpg"
           alt={t("hero.backgroundAlt")}
           className="w-full h-full object-cover"
         />
       </div>
-
-      {/* Content */}
-      <div className="relative z-20 xl:max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <motion.div variants={containerVariants} initial="hidden" animate="visible" className="max-w-5xl mx-auto">
+      <div className="relative z-20 xl:max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center  py-14 sm:py-16 md:py-20">
+        <motion.div
+          variants={containerVariants}
+          initial="hidden"
+          animate="visible"
+          className="max-w-5xl mx-auto pt-2"
+        >
           {/* Main Headline */}
           <motion.h1
             variants={itemVariants}
@@ -51,7 +58,9 @@ const Hero = () => {
           >
             {t("hero.title.line1")}
             <br />
-            <span className="text-[#D4AF37] drop-shadow-[3px_3px_6px_rgba(0,0,0,0.9)]">{t("hero.title.line2")}</span>
+            <span className="text-[#D4AF37] drop-shadow-[3px_3px_6px_rgba(0,0,0,0.9)]">
+              {t("hero.title.line2")}
+            </span>
           </motion.h1>
 
           {/* Subtext */}
@@ -72,8 +81,13 @@ const Hero = () => {
               whileTap={{ scale: 0.95 }}
               className="w-full sm:w-auto bg-[#D4AF37] hover:bg-[#D4AF37]/90 text-[#0A1D37] px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg font-medium transition-all duration-300 transform hover:scale-105 flex items-center justify-center space-x-2 space-x-reverse group shadow-lg touch-manipulation"
             >
-              <span className="text-sm sm:text-base">{t("hero.cta.quote")}</span>
-              <ArrowLeft size={18} className="group-hover:translate-x-1 transition-transform duration-300" />
+              <span className="text-sm sm:text-base">
+                {t("hero.cta.quote")}
+              </span>
+              <ArrowLeft
+                size={18}
+                className="group-hover:translate-x-1 transition-transform duration-300"
+              />
             </motion.button>
 
             <motion.button
@@ -81,19 +95,32 @@ const Hero = () => {
               whileTap={{ scale: 0.95 }}
               className="w-full sm:w-auto border-2 border-[#D4AF37] text-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#0A1D37] px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg font-medium transition-all duration-300 flex items-center justify-center space-x-2 space-x-reverse group shadow-lg touch-manipulation"
             >
-              <Play size={18} className="group-hover:scale-110 transition-transform duration-300" />
-              <span className="text-sm sm:text-base">{t("hero.cta.portfolio")}</span>
+              <Play
+                size={18}
+                className="group-hover:scale-110 transition-transform duration-300"
+              />
+              <span className="text-sm sm:text-base">
+                {t("hero.cta.portfolio")}
+              </span>
             </motion.button>
           </motion.div>
 
           {/* Stats */}
           <motion.div
             variants={itemVariants}
-            className="mt-12 sm:mt-16 grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8 max-w-3xl mx-auto px-4"
+            className="mt-12 sm:mt-16 grid grid-cols-3 gap-6 sm:gap-8 max-w-3xl mx-auto px-4"
           >
             <div className="text-center py-4">
               <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#D4AF37] mb-2 drop-shadow-[2px_2px_4px_rgba(0,0,0,0.8)]">
-                500+
+                <CountUp
+                  from={0}
+                  to={500}
+                  separator=","
+                  direction="up"
+                  duration={2}
+                  className="count-up-text"
+                />
+                +
               </div>
               <div className="text-sm sm:text-base text-white/80 drop-shadow-[2px_2px_4px_rgba(0,0,0,0.8)]">
                 {t("hero.stats.events")}
@@ -101,7 +128,14 @@ const Hero = () => {
             </div>
             <div className="text-center py-4">
               <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#D4AF37] mb-2 drop-shadow-[2px_2px_4px_rgba(0,0,0,0.8)]">
-                8
+                <CountUp
+                  from={0}
+                  to={8}
+                  separator=","
+                  direction="up"
+                  duration={2}
+                  className="count-up-text"
+                />
               </div>
               <div className="text-sm sm:text-base text-white/80 drop-shadow-[2px_2px_4px_rgba(0,0,0,0.8)]">
                 {t("hero.stats.experience")}
@@ -109,7 +143,15 @@ const Hero = () => {
             </div>
             <div className="text-center py-4">
               <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#D4AF37] mb-2 drop-shadow-[2px_2px_4px_rgba(0,0,0,0.8)]">
-                100%
+                <CountUp
+                  from={0}
+                  to={100}
+                  separator=","
+                  direction="up"
+                  duration={2}
+                  className="count-up-text"
+                />
+                %
               </div>
               <div className="text-sm sm:text-base text-white/80 drop-shadow-[2px_2px_4px_rgba(0,0,0,0.8)]">
                 {t("hero.stats.satisfaction")}
@@ -139,7 +181,7 @@ const Hero = () => {
         </motion.div>
       </motion.div>
     </section>
-  )
-}
+  );
+};
 
-export default Hero
+export default Hero;
