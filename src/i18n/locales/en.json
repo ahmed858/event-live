@@ -1,0 +1,285 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "process": "Process",
+    "contact": "Contact"
+  },
+  "hero": {
+    "backgroundAlt": "Professional photography and lighting equipment setup",
+    "title": {
+      "line1": "We Document Your Moment",
+      "line2": "And Deliver It in Sound and Vision"
+    },
+    "subtitle": "Professional photography, videography, and live streaming for festivals, conferences, national events, and more.",
+    "cta": {
+      "quote": "Request Quote",
+      "portfolio": "View Portfolio"
+    },
+    "stats": {
+      "events": "Events Documented",
+      "experience": "Years Experience",
+      "satisfaction": "Client Satisfaction"
+    }
+  },
+  "services": {
+    "title": "Our Distinguished Services",
+    "subtitle": "We offer a comprehensive range of photography and visual production services for all types of events",
+    "exhibitions": {
+      "title": "Exhibitions",
+      "description": "Professional photography for commercial and cultural exhibitions"
+    },
+    "festivals": {
+      "title": "Festivals",
+      "description": "Documenting cultural and entertainment festivals"
+    },
+    "national": {
+      "title": "National Events",
+      "description": "Comprehensive coverage of national and official occasions"
+    },
+    "openings": {
+      "title": "Openings",
+      "description": "Documenting special opening moments"
+    },
+    "conferences": {
+      "title": "Conferences",
+      "description": "Photography and live streaming for conferences and seminars"
+    },
+    "corporate": {
+      "title": "Corporate",
+      "description": "Photography services for corporate events"
+    },
+    "realestate": {
+      "title": "Real Estate Photography",
+      "description": "Professional photography for properties and projects"
+    },
+    "advertising": {
+      "title": "Product Advertising",
+      "description": "Innovative marketing advertisement production"
+    },
+    "location": {
+      "title": "Riyadh - Serving All Regions of Saudi Arabia",
+      "description": "Our professional team is ready to travel anywhere in the Kingdom to document your event with the highest quality standards"
+    },
+    "photography": {
+      "title": "Photography",
+      "description": "Capturing special moments with the highest quality and creativity"
+    },
+    "videography": {
+      "title": "Videography",
+      "description": "Professional video production that tells your event's story"
+    },
+    "livestream": {
+      "title": "Live Streaming",
+      "description": "High-quality live streaming for all types of events"
+    }
+  },
+  "portfolio": {
+    "title": "Our Portfolio",
+    "description": "Browse through a selection of our best work documenting various events",
+    "categories": {
+      "all": "All",
+      "exhibitions": "Exhibitions",
+      "festivals": "Festivals",
+      "conferences": "Conferences",
+      "corporate": "Corporate",
+      "realestate": "Real Estate"
+    },
+    "items": {
+      "bookFair": {
+        "title": "Riyadh International Book Fair"
+      },
+      "culturalFestival": {
+        "title": "Janadriyah Cultural Festival"
+      },
+      "fintechConference": {
+        "title": "Fintech Conference"
+      },
+      "aramcoOpening": {
+        "title": "Aramco Opening Ceremony"
+      },
+      "neomProject": {
+        "title": "NEOM Residential Project"
+      },
+      "shoppingFestival": {
+        "title": "Riyadh Shopping Festival"
+      }
+    }
+  },
+  "process": {
+    "title": "How We Work",
+    "description": "A simple and organized process to ensure the best results",
+    "steps": {
+      "consultation": {
+        "title": "Communication & Consultation",
+        "description": "We communicate with you to understand your needs and event requirements in detail"
+      },
+      "planning": {
+        "title": "Planning & Preparation",
+        "description": "We create a comprehensive photography plan and prepare the appropriate equipment for your event"
+      },
+      "execution": {
+        "title": "Execution & Delivery",
+        "description": "We execute the photography with the highest quality and deliver the results on time"
+      }
+    },
+    "cta": "Start Your Project With Us"
+  },
+  "videoHighlights": {
+    "title": "Our Video Highlights",
+    "description": "Watch selected clips from our best visual productions for various events",
+    "videos": {
+      "riyadhSeason": {
+        "title": "Riyadh Season Festival"
+      },
+      "futureInvestment": {
+        "title": "Future Investment Initiative Conference"
+      },
+      "bookFair": {
+        "title": "International Book Fair"
+      },
+      "qiddiyaOpening": {
+        "title": "Qiddiya Project Opening Ceremony"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Client Testimonials",
+    "description": "We take pride in our clients' trust and appreciation for the quality of our services",
+    "clients": {
+      "title": "Our Distinguished Clients",
+      "ahmed": {
+        "name": "Ahmed Al-Mohammed",
+        "position": "Events Manager at Aramco",
+        "content": "EventLive team provided exceptional service in documenting our annual conference. The quality and professionalism were at the highest level."
+      },
+      "fatima": {
+        "name": "Fatima Al-Otaibi",
+        "position": "Events Coordinator at Ministry of Culture",
+        "content": "We worked with EventLive on several cultural occasions, and the results always exceeded expectations. A professional and creative team."
+      },
+      "khalid": {
+        "name": "Khalid Al-Rashid",
+        "position": "Marketing Manager - Al-Rashid Group",
+        "content": "The creativity and precision in execution made us choose EventLive as a permanent partner for documenting our corporate events."
+      },
+      "nora": {
+        "name": "Nora Al-Saad",
+        "position": "Exhibitions Manager - Riyadh International Center",
+        "content": "Excellent service and professional team. They managed to document our exhibition in a creative and attractive way."
+      }
+    },
+    "location": {
+      "title": "Riyadh - Serving All Regions of Saudi Arabia",
+      "description": "Our professional team is ready to travel anywhere in the Kingdom to document your event"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "Get a custom quote for your event or contact us to discuss your needs",
+    "info": {
+      "title": "Contact Information",
+      "description": "We are here to help you document your event in the best possible way. Contact us through any of the following methods:",
+      "phone": {
+        "label": "Phone Number"
+      },
+      "email": {
+        "label": "Email"
+      },
+      "location": {
+        "label": "Location",
+        "address": "Riyadh, Saudi Arabia",
+        "coverage": "We serve all regions of the Kingdom"
+      },
+      "hours": {
+        "title": "Working Hours",
+        "weekdays": "Sunday - Thursday",
+        "weekdaysTime": "9:00 AM - 6:00 PM",
+        "weekend": "Friday - Saturday",
+        "weekendTime": "Based on event nature"
+      }
+    },
+    "form": {
+      "title": "Get a Quote",
+      "name": {
+        "label": "Name",
+        "placeholder": "Enter your full name"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "example@email.com"
+      },
+      "phone": {
+        "label": "Phone Number",
+        "placeholder": "05xxxxxxxx"
+      },
+      "eventType": {
+        "label": "Event Type",
+        "placeholder": "Select event type"
+      },
+      "eventDate": {
+        "label": "Event Date"
+      },
+      "details": {
+        "label": "Event Details",
+        "placeholder": "Write your event details, location, number of participants, and required services..."
+      },
+      "file": {
+        "label": "Upload File (Optional)",
+        "placeholder": "Drag file here or click to select",
+        "note": "Supported files: PDF, DOC, DOCX, JPG, PNG (Max 10MB)"
+      },
+      "eventTypes": {
+        "exhibition": "Exhibition",
+        "festival": "Festival",
+        "conference": "Conference",
+        "corporate": "Corporate Event",
+        "opening": "Opening Ceremony",
+        "national": "National Event",
+        "realestate": "Real Estate Photography",
+        "product": "Product Advertisement",
+        "other": "Other"
+      },
+      "submit": "Send Request",
+      "submitting": "Sending...",
+      "successMessage": "Your request has been sent successfully! We will contact you soon."
+    }
+  },
+  "footer": {
+    "description": "We document your moment and deliver it in sound and vision. We provide photography, videography, and live streaming services for various events throughout Saudi Arabia.",
+    "location": "Riyadh, Saudi Arabia",
+    "sections": {
+      "services": "Our Services",
+      "company": "Company"
+    },
+    "links": {
+      "services": {
+        "exhibitions": "Exhibitions",
+        "festivals": "Festivals",
+        "conferences": "Conferences",
+        "corporate": "Corporate"
+      },
+      "company": {
+        "about": "About Us",
+        "portfolio": "Our Work",
+        "process": "How We Work",
+        "contact": "Contact Us"
+      },
+      "legal": {
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Use",
+        "refund": "Refund Policy"
+      }
+    },
+    "social": {
+      "followUs": "Follow Us:"
+    },
+    "newsletter": {
+      "title": "Subscribe to our newsletter:",
+      "placeholder": "Your email",
+      "subscribe": "Subscribe"
+    },
+    "copyright": "All rights reserved."
+  }
+}
