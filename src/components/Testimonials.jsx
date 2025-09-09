@@ -96,7 +96,7 @@ const Testimonials = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="mb-20"
+          className="mb-20 h-[300px] md:h-[300px] lg:h-[300px] flex"
         >
           <Swiper
             modules={[Navigation, Pagination, Autoplay]}
@@ -120,45 +120,47 @@ const Testimonials = () => {
               },
             }}
             className="testimonials-swiper"
-            dir="rtl"
+            // style={{ height: "100%" }}
           >
             {testimonials.map((testimonial) => (
-              <SwiperSlide key={testimonial.id}>
+              <SwiperSlide key={testimonial.id} className="pb-5">
                 <motion.div
                   whileHover={{ y: -10 }}
                   transition={{ duration: 0.3 }}
-                  className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 h-full"
+                  className="bg-white rounded-xl p-6 shadow-lg mb-5 hover:shadow-xl transition-all duration-300 flex flex-col justify-between h-full w-full"
+                  style={{ height: "100%" }}
                 >
                   {/* Quote Icon */}
-                  <div className="mb-4">
+                  <div className="space-y-4">
                     <Quote size={32} className="text-gold" />
-                  </div>
 
-                  {/* Content */}
-                  <p className="text-gray-600 leading-relaxed mb-6 text-right">
-                    "{testimonial.content}"
-                  </p>
-
-                  {/* Rating */}
-                  <div className="flex justify-end mb-4">
-                    {renderStars(testimonial.rating)}
+                    {/* Content */}
+                    <p className="text-gray-600 leading-relaxed text-right">
+                      "{testimonial.content}"
+                    </p>
                   </div>
 
                   {/* Author */}
-                  <div className="flex items-center justify-end">
-                    <div className="text-right mr-4">
-                      <h4 className="font-bold text-primary">
-                        {testimonial.name}
-                      </h4>
-                      <p className="text-sm text-gray-500">
-                        {testimonial.position}
-                      </p>
+                  <div className="space-y-4">
+                    {/* Rating */}
+                    <div className="flex justify-end">
+                      {renderStars(testimonial.rating)}
                     </div>
-                    <img
-                      src={testimonial.avatar || PLACEHOLDER_SVG}
-                      alt={testimonial.name}
-                      className="w-12 h-12 rounded-full object-cover"
-                    />
+                    <div className="flex items-center justify-end gap-4">
+                      <div className="text-right mr-4">
+                        <h4 className="font-bold text-primary">
+                          {testimonial.name}
+                        </h4>
+                        <p className="text-sm text-gray-500">
+                          {testimonial.position}
+                        </p>
+                      </div>
+                      <img
+                        src={testimonial.avatar || PLACEHOLDER_SVG}
+                        alt={testimonial.name}
+                        className="w-12 h-12 rounded-full object-cover"
+                      />
+                    </div>
                   </div>
                 </motion.div>
               </SwiperSlide>

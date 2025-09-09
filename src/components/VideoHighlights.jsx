@@ -112,11 +112,11 @@ const VideoHighlights = () => {
               },
             }}
             className="video-highlights-swiper"
-            dir="rtl"
+            dir={document.documentElement.dir || "ltr"}
           >
             {videos.map((video, index) => (
               <SwiperSlide key={video.id}>
-                <div className="relative group cursor-pointer rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300">
+                <div className="relative group mb-5 cursor-pointer rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300">
                   <div className="aspect-video relative overflow-hidden">
                     <img
                       src={video.thumbnail || PLACEHOLDER_SVG}
@@ -147,7 +147,7 @@ const VideoHighlights = () => {
                           whileTap={{ scale: 0.9 }}
                           className="w-16 h-16 bg-white/90 rounded-full flex items-center justify-center shadow-lg"
                         >
-                          <Play size={24} className="text-primary mr-1" />
+                          <Play size={24} className="text-primary" />
                         </motion.div>
                       </div>
 
@@ -170,7 +170,7 @@ const VideoHighlights = () => {
           </Swiper>
 
           {/* Custom Navigation Buttons */}
-          <div className="flex justify-center mt-8 space-x-4 space-x-reverse">
+          <div dir="ltr" className="flex justify-center mt-8 gap-x-4">
             <button className="swiper-button-prev-custom w-12 h-12 bg-primary hover:bg-action text-white rounded-full flex items-center justify-center transition-colors duration-300">
               <svg
                 width="20"

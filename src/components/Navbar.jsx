@@ -1,25 +1,25 @@
-"use client"
+"use client";
 
-import { useState, useEffect } from "react"
-import { Menu, X, Phone, Mail } from "lucide-react"
-import { motion, AnimatePresence } from "framer-motion"
-import { useTranslation } from "react-i18next"
-import LanguageSwitcher from "./LanguageSwitcher"
+import { useState, useEffect } from "react";
+import { Menu, X, Phone, Mail } from "lucide-react";
+import { motion, AnimatePresence } from "framer-motion";
+import { useTranslation } from "react-i18next";
+import LanguageSwitcher from "./LanguageSwitcher";
 
 const Navbar = () => {
-  const [isOpen, setIsOpen] = useState(false)
-  const [isScrolled, setIsScrolled] = useState(false)
-  const { t } = useTranslation()
+  const [isOpen, setIsOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+  const { t } = useTranslation();
 
   useEffect(() => {
     const handleScroll = () => {
-      const scrolled = window.scrollY > 50
-      setIsScrolled(scrolled)
-    }
+      const scrolled = window.scrollY > 50;
+      setIsScrolled(scrolled);
+    };
 
-    window.addEventListener("scroll", handleScroll)
-    return () => window.removeEventListener("scroll", handleScroll)
-  }, [])
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   const navItems = [
     { name: t("nav.home"), href: "#home" },
@@ -27,12 +27,14 @@ const Navbar = () => {
     { name: t("nav.portfolio"), href: "#portfolio" },
     { name: t("nav.process"), href: "#process" },
     { name: t("nav.contact"), href: "#contact" },
-  ]
+  ];
 
   return (
     <nav
       className={`fixed top-0 w-full z-50 transition-all duration-500 ${
-        isScrolled ? "bg-white/95 backdrop-blur-md shadow-lg" : "bg-black/30 backdrop-blur-sm"
+        isScrolled
+          ? "bg-white/95 backdrop-blur-md shadow-lg"
+          : "bg-black/30 backdrop-blur-sm"
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -52,7 +54,7 @@ const Navbar = () => {
 
           {/* Desktop Navigation */}
           <div className="hidden md:block">
-            <div className="flex items-center space-x-4 lg:space-x-8 space-x-reverse">
+            <div className="flex items-center gap-x-4 lg:gap-x-8">
               {navItems.map((item, index) => (
                 <motion.a
                   key={item.name}
@@ -61,7 +63,9 @@ const Navbar = () => {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: index * 0.1 }}
                   className={`text-sm lg:text-base font-medium transition-all duration-500 hover:text-gold px-2 py-1 rounded-md ${
-                    isScrolled ? "text-[#0A1D37] hover:bg-black/5" : "text-white hover:bg-white/10"
+                    isScrolled
+                      ? "text-[#0A1D37] hover:bg-black/5"
+                      : "text-white hover:bg-white/10"
                   }`}
                 >
                   {item.name}
@@ -78,8 +82,10 @@ const Navbar = () => {
               href="tel:0536753679"
               initial={{ opacity: 0, x: 20 }}
               animate={{ opacity: 1, x: 0 }}
-              className={`flex items-center space-x-2 space-x-reverse text-sm transition-all duration-500 hover:text-gold px-2 py-1 rounded-md ${
-                isScrolled ? "text-[#0A1D37] hover:bg-black/5" : "text-white hover:bg-white/10"
+              className={`flex items-center gap-x-2 text-sm transition-all duration-500 hover:text-gold px-2 py-1 rounded-md ${
+                isScrolled
+                  ? "text-[#0A1D37] hover:bg-black/5"
+                  : "text-white hover:bg-white/10"
               }`}
             >
               <Phone size={16} />
@@ -91,8 +97,10 @@ const Navbar = () => {
               initial={{ opacity: 0, x: 20 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ delay: 0.1 }}
-              className={`flex items-center space-x-2 space-x-reverse text-sm transition-all duration-500 hover:text-gold px-2 py-1 rounded-md ${
-                isScrolled ? "text-[#0A1D37] hover:bg-black/5" : "text-white hover:bg-white/10"
+              className={`flex items-center gap-x-2 text-sm transition-all duration-500 hover:text-gold px-2 py-1 rounded-md ${
+                isScrolled
+                  ? "text-[#0A1D37] hover:bg-black/5"
+                  : "text-white hover:bg-white/10"
               }`}
             >
               <Mail size={16} />
@@ -106,7 +114,9 @@ const Navbar = () => {
             <button
               onClick={() => setIsOpen(!isOpen)}
               className={`p-2 rounded-md transition-all duration-500 touch-manipulation ${
-                isScrolled ? "text-[#0A1D37] hover:bg-black/5" : "text-white hover:bg-white/20"
+                isScrolled
+                  ? "text-[#0A1D37] hover:bg-black/5"
+                  : "text-white hover:bg-white/20"
               }`}
             >
               {isOpen ? <X size={20} /> : <Menu size={20} />}
@@ -141,14 +151,14 @@ const Navbar = () => {
               <div className="pt-3 border-t border-gray-200 space-y-3">
                 <a
                   href="tel:0536753679"
-                  className="flex items-center space-x-2 space-x-reverse text-[#0A1D37] hover:text-gold transition-colors duration-300 py-2 px-2 rounded-md hover:bg-gray-50 touch-manipulation"
+                  className="flex items-center gap-x-2 text-[#0A1D37] hover:text-gold transition-colors duration-300 py-2 px-2 rounded-md hover:bg-gray-50 touch-manipulation"
                 >
                   <Phone size={16} />
                   <span>0536753679</span>
                 </a>
                 <a
                   href="mailto:eventliveksa@gmail.com"
-                  className="flex items-center space-x-2 space-x-reverse text-[#0A1D37] hover:text-gold transition-colors duration-300 py-2 px-2 rounded-md hover:bg-gray-50 touch-manipulation break-all"
+                  className="flex items-center gap-x-2 text-[#0A1D37] hover:text-gold transition-colors duration-300 py-2 px-2 rounded-md hover:bg-gray-50 touch-manipulation break-all"
                 >
                   <Mail size={16} />
                   <span>eventliveksa@gmail.com</span>
@@ -159,7 +169,7 @@ const Navbar = () => {
         )}
       </AnimatePresence>
     </nav>
-  )
-}
+  );
+};
 
-export default Navbar
+export default Navbar;

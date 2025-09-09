@@ -80,7 +80,7 @@ const Hero = () => {
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="w-full sm:w-auto bg-gold hover:bg-gold/90 text-[#0A1D37] px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg font-medium transition-all duration-300 transform hover:scale-105 flex items-center justify-center space-x-2 space-x-reverse group shadow-lg touch-manipulation"
+              className="w-full sm:w-auto bg-gold hover:bg-gold/90 text-[#0A1D37] px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg font-medium transition-all duration-300 transform hover:scale-105 flex items-center justify-center gap-x-2 space-x-reverse group shadow-lg touch-manipulation"
             >
               <span className="text-sm sm:text-base">
                 {t("hero.cta.quote")}
@@ -94,7 +94,7 @@ const Hero = () => {
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="w-full sm:w-auto border-2 border-gold text-gold hover:bg-gold hover:text-[#0A1D37] px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg font-medium transition-all duration-300 flex items-center justify-center space-x-2 space-x-reverse group shadow-lg touch-manipulation"
+              className="w-full sm:w-auto border-2 border-gold text-gold hover:bg-gold hover:text-[#0A1D37] px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg font-medium transition-all duration-300 flex items-center justify-center gap-x-2 space-x-reverse group shadow-lg touch-manipulation"
             >
               <Play
                 size={18}
