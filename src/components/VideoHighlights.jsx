@@ -1,60 +1,67 @@
-"use client"
+"use client";
 
-import { useRef } from "react"
-import { motion } from "framer-motion"
-import { Swiper, SwiperSlide } from "swiper/react"
-import { Navigation, Pagination, Autoplay } from "swiper/modules"
-import { Play } from "lucide-react"
-import { useTranslation } from "react-i18next"
-import "swiper/css"
-import "swiper/css/navigation"
-import "swiper/css/pagination"
+import { useRef } from "react";
+import { motion } from "framer-motion";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Navigation, Pagination, Autoplay } from "swiper/modules";
+import { Play } from "lucide-react";
+import { useTranslation } from "react-i18next";
+import "swiper/css";
+import "swiper/css/navigation";
+import "swiper/css/pagination";
+import {
+  FUTURE_INVESTMENT_INITIATIVE_CONFERENCE_WITH_SPEAK,
+  INTERNATIONAL_BOOK_FAIR_WITH_VISITORS_AND_DISPLAYS,
+  PLACEHOLDER_SVG,
+  QIDDIYA_PROJECT_OPENING_CEREMONY_WITH_FIREWORKS,
+  RIYADH_SEASON_FESTIVAL_WITH_LIGHTS_AND_ENTERTAINME,
+} from "@/Constants";
 
 const VideoHighlights = () => {
-  const { t } = useTranslation()
-  const videoRefs = useRef([])
+  const { t } = useTranslation();
+  const videoRefs = useRef([]);
 
   const videos = [
     {
       id: 1,
       title: t("videoHighlights.videos.riyadhSeason.title"),
-      thumbnail: "/riyadh-season-festival-with-lights-and-entertainme.jpg",
+      thumbnail: RIYADH_SEASON_FESTIVAL_WITH_LIGHTS_AND_ENTERTAINME,
       videoUrl: "https://example.com/video1.mp4",
       duration: "2:30",
     },
     {
       id: 2,
       title: t("videoHighlights.videos.futureInvestment.title"),
-      thumbnail: "/future-investment-initiative-conference-with-speak.jpg",
+      thumbnail: FUTURE_INVESTMENT_INITIATIVE_CONFERENCE_WITH_SPEAK,
       videoUrl: "https://example.com/video2.mp4",
       duration: "3:15",
     },
     {
       id: 3,
       title: t("videoHighlights.videos.bookFair.title"),
-      thumbnail: "/international-book-fair-with-visitors-and-displays.jpg",
+      thumbnail: INTERNATIONAL_BOOK_FAIR_WITH_VISITORS_AND_DISPLAYS,
       videoUrl: "https://example.com/video3.mp4",
       duration: "1:45",
     },
     {
       id: 4,
       title: t("videoHighlights.videos.qiddiyaOpening.title"),
-      thumbnail: "/qiddiya-project-opening-ceremony-with-fireworks.jpg",
+      thumbnail: QIDDIYA_PROJECT_OPENING_CEREMONY_WITH_FIREWORKS,
       videoUrl: "https://example.com/video4.mp4",
       duration: "4:20",
     },
-  ]
+  ];
 
   const handleVideoPlay = (index) => {
-    const video = videoRefs.current[index]
+    const video = videoRefs.current[index];
     if (video) {
       if (video.paused) {
-        video.play()
+        video.play();
       } else {
-        video.pause()
+        video.pause();
       }
     }
-  }
+  };
 
   return (
     <section className="section-padding bg-white">
@@ -66,7 +73,9 @@ const VideoHighlights = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-6">{t("videoHighlights.title")}</h2>
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-6">
+            {t("videoHighlights.title")}
+          </h2>
           <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
             {t("videoHighlights.description")}
           </p>
@@ -110,7 +119,7 @@ const VideoHighlights = () => {
                 <div className="relative group cursor-pointer rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300">
                   <div className="aspect-video relative overflow-hidden">
                     <img
-                      src={video.thumbnail || "/placeholder.svg"}
+                      src={video.thumbnail || PLACEHOLDER_SVG}
                       alt={video.title}
                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                     />
@@ -163,7 +172,13 @@ const VideoHighlights = () => {
           {/* Custom Navigation Buttons */}
           <div className="flex justify-center mt-8 space-x-4 space-x-reverse">
             <button className="swiper-button-prev-custom w-12 h-12 bg-primary hover:bg-action text-white rounded-full flex items-center justify-center transition-colors duration-300">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
                 <path
                   d="M15 18L9 12L15 6"
                   stroke="currentColor"
@@ -174,7 +189,13 @@ const VideoHighlights = () => {
               </svg>
             </button>
             <button className="swiper-button-next-custom w-12 h-12 bg-primary hover:bg-action text-white rounded-full flex items-center justify-center transition-colors duration-300">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
                 <path
                   d="M9 18L15 12L9 6"
                   stroke="currentColor"
@@ -188,7 +209,7 @@ const VideoHighlights = () => {
         </motion.div>
       </div>
     </section>
-  )
-}
+  );
+};
 
-export default VideoHighlights
+export default VideoHighlights;

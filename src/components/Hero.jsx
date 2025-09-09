@@ -1,5 +1,6 @@
 "use client";
 import CountUp from "@/components/ui/count-up";
+import { PROFESSIONAL_EVENT_PHOTOGRAPHY_SETUP_WITH_CAMERAS } from "@/Constants";
 import { motion } from "framer-motion";
 import { Play, ArrowLeft } from "lucide-react";
 import { useTranslation } from "react-i18next";
@@ -39,7 +40,7 @@ const Hero = () => {
       <div className="absolute inset-0 z-0 w-full h-full">
         <div className="absolute inset-0 bg-gradient-to-br from-[#0A1D37]/90 via-[#0A1D37]/80 to-[#0A1D37]/70 z-10 w-full h-full"></div>
         <img
-          src="/professional-event-photography-setup-with-cameras-.jpg"
+          src={PROFESSIONAL_EVENT_PHOTOGRAPHY_SETUP_WITH_CAMERAS}
           alt={t("hero.backgroundAlt")}
           className="w-full h-full object-cover"
         />
@@ -58,7 +59,7 @@ const Hero = () => {
           >
             {t("hero.title.line1")}
             <br />
-            <span className="text-[#D4AF37] drop-shadow-[3px_3px_6px_rgba(0,0,0,0.9)]">
+            <span className="text-gold drop-shadow-[3px_3px_6px_rgba(0,0,0,0.9)]">
               {t("hero.title.line2")}
             </span>
           </motion.h1>
@@ -79,7 +80,7 @@ const Hero = () => {
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="w-full sm:w-auto bg-[#D4AF37] hover:bg-[#D4AF37]/90 text-[#0A1D37] px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg font-medium transition-all duration-300 transform hover:scale-105 flex items-center justify-center space-x-2 space-x-reverse group shadow-lg touch-manipulation"
+              className="w-full sm:w-auto bg-gold hover:bg-gold/90 text-[#0A1D37] px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg font-medium transition-all duration-300 transform hover:scale-105 flex items-center justify-center space-x-2 space-x-reverse group shadow-lg touch-manipulation"
             >
               <span className="text-sm sm:text-base">
                 {t("hero.cta.quote")}
@@ -93,7 +94,7 @@ const Hero = () => {
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="w-full sm:w-auto border-2 border-[#D4AF37] text-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#0A1D37] px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg font-medium transition-all duration-300 flex items-center justify-center space-x-2 space-x-reverse group shadow-lg touch-manipulation"
+              className="w-full sm:w-auto border-2 border-gold text-gold hover:bg-gold hover:text-[#0A1D37] px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg font-medium transition-all duration-300 flex items-center justify-center space-x-2 space-x-reverse group shadow-lg touch-manipulation"
             >
               <Play
                 size={18}
@@ -111,7 +112,7 @@ const Hero = () => {
             className="mt-12 sm:mt-16 grid grid-cols-3 gap-6 sm:gap-8 max-w-3xl mx-auto px-4"
           >
             <div className="text-center py-4">
-              <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#D4AF37] mb-2 drop-shadow-[2px_2px_4px_rgba(0,0,0,0.8)]">
+              <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-gold mb-2 drop-shadow-[2px_2px_4px_rgba(0,0,0,0.8)]">
                 <CountUp
                   from={0}
                   to={500}
@@ -127,7 +128,7 @@ const Hero = () => {
               </div>
             </div>
             <div className="text-center py-4">
-              <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#D4AF37] mb-2 drop-shadow-[2px_2px_4px_rgba(0,0,0,0.8)]">
+              <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-gold mb-2 drop-shadow-[2px_2px_4px_rgba(0,0,0,0.8)]">
                 <CountUp
                   from={0}
                   to={8}
@@ -142,7 +143,7 @@ const Hero = () => {
               </div>
             </div>
             <div className="text-center py-4">
-              <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#D4AF37] mb-2 drop-shadow-[2px_2px_4px_rgba(0,0,0,0.8)]">
+              <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-gold mb-2 drop-shadow-[2px_2px_4px_rgba(0,0,0,0.8)]">
                 <CountUp
                   from={0}
                   to={100}

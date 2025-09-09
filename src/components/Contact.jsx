@@ -110,14 +110,14 @@ const Contact = () => {
                 whileHover={{ x: 10 }}
                 className="flex items-center space-x-3 sm:space-x-4 space-x-reverse p-3 sm:p-4 bg-gray-50 rounded-lg"
               >
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-[#D4AF37] rounded-lg flex items-center justify-center flex-shrink-0">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gold rounded-lg flex items-center justify-center flex-shrink-0">
                   <Phone size={18} className="text-white sm:w-6 sm:h-6" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <h4 className="font-bold text-[#0A1D37] text-sm sm:text-base">{t("contact.info.phone.label")}</h4>
                   <a
                     href="tel:0536753679"
-                    className="text-gray-600 hover:text-[#D4AF37] transition-colors duration-300 text-sm sm:text-base break-all"
+                    className="text-gray-600 hover:text-gold transition-colors duration-300 text-sm sm:text-base break-all"
                   >
                     0536753679
                   </a>
@@ -128,14 +128,14 @@ const Contact = () => {
                 whileHover={{ x: 10 }}
                 className="flex items-center space-x-3 sm:space-x-4 space-x-reverse p-3 sm:p-4 bg-gray-50 rounded-lg"
               >
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-[#D4AF37] rounded-lg flex items-center justify-center flex-shrink-0">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gold rounded-lg flex items-center justify-center flex-shrink-0">
                   <Mail size={18} className="text-white sm:w-6 sm:h-6" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <h4 className="font-bold text-[#0A1D37] text-sm sm:text-base">{t("contact.info.email.label")}</h4>
                   <a
                     href="mailto:eventliveksa@gmail.com"
-                    className="text-gray-600 hover:text-[#D4AF37] transition-colors duration-300 text-sm sm:text-base break-all"
+                    className="text-gray-600 hover:text-gold transition-colors duration-300 text-sm sm:text-base break-all"
                   >
                     eventliveksa@gmail.com
                   </a>
@@ -146,7 +146,7 @@ const Contact = () => {
                 whileHover={{ x: 10 }}
                 className="flex items-start space-x-3 sm:space-x-4 space-x-reverse p-3 sm:p-4 bg-gray-50 rounded-lg"
               >
-                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-[#D4AF37] rounded-lg flex items-center justify-center flex-shrink-0">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gold rounded-lg flex items-center justify-center flex-shrink-0">
                   <MapPin size={18} className="text-white sm:w-6 sm:h-6" />
                 </div>
                 <div className="min-w-0 flex-1">
@@ -196,7 +196,7 @@ const Contact = () => {
                     value={formData.name}
                     onChange={handleInputChange}
                     required
-                    className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#D4AF37] focus:border-transparent transition-all duration-300 text-sm sm:text-base"
+                    className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent transition-all duration-300 text-sm sm:text-base"
                     placeholder={t("contact.form.name.placeholder")}
                   />
                 </div>
@@ -212,7 +212,7 @@ const Contact = () => {
                     value={formData.email}
                     onChange={handleInputChange}
                     required
-                    className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#D4AF37] focus:border-transparent transition-all duration-300 text-sm sm:text-base"
+                    className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent transition-all duration-300 text-sm sm:text-base"
                     placeholder={t("contact.form.email.placeholder")}
                   />
                 </div>
@@ -230,7 +230,7 @@ const Contact = () => {
                     value={formData.phone}
                     onChange={handleInputChange}
                     required
-                    className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#D4AF37] focus:border-transparent transition-all duration-300 text-sm sm:text-base"
+                    className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent transition-all duration-300 text-sm sm:text-base"
                     placeholder={t("contact.form.phone.placeholder")}
                   />
                 </div>
@@ -244,7 +244,7 @@ const Contact = () => {
                     value={formData.eventType}
                     onChange={handleInputChange}
                     required
-                    className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#D4AF37] focus:border-transparent transition-all duration-300 text-sm sm:text-base"
+                    className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent transition-all duration-300 text-sm sm:text-base"
                   >
                     <option value="">{t("contact.form.eventType.placeholder")}</option>
                     {eventTypes.map((type) => (
@@ -266,7 +266,7 @@ const Contact = () => {
                   name="eventDate"
                   value={formData.eventDate}
                   onChange={handleInputChange}
-                  className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#D4AF37] focus:border-transparent transition-all duration-300 text-sm sm:text-base"
+                  className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent transition-all duration-300 text-sm sm:text-base"
                 />
               </div>
 
@@ -281,7 +281,7 @@ const Contact = () => {
                   onChange={handleInputChange}
                   required
                   rows={4}
-                  className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#D4AF37] focus:border-transparent transition-all duration-300 resize-none text-sm sm:text-base"
+                  className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent transition-all duration-300 resize-none text-sm sm:text-base"
                   placeholder={t("contact.form.details.placeholder")}
                 />
               </div>
@@ -298,9 +298,9 @@ const Contact = () => {
                     accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"
                     className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
                   />
-                  <div className="w-full px-3 sm:px-4 py-2 sm:py-3 border-2 border-dashed border-gray-300 rounded-lg text-center hover:border-[#D4AF37] transition-colors duration-300">
+                  <div className="w-full px-3 sm:px-4 py-2 sm:py-3 border-2 border-dashed border-gray-300 rounded-lg text-center hover:border-gold transition-colors duration-300">
                     {formData.file ? (
-                      <span className="text-[#D4AF37] text-sm sm:text-base break-all">{formData.file.name}</span>
+                      <span className="text-gold text-sm sm:text-base break-all">{formData.file.name}</span>
                     ) : (
                       <span className="text-gray-500 text-sm sm:text-base">{t("contact.form.file.placeholder")}</span>
                     )}
@@ -315,7 +315,7 @@ const Contact = () => {
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
                 className={`w-full py-3 sm:py-4 rounded-lg font-bold text-white transition-all duration-300 flex items-center justify-center space-x-2 space-x-reverse touch-manipulation text-sm sm:text-base ${
-                  isSubmitting ? "bg-gray-400 cursor-not-allowed" : "bg-[#D4AF37] hover:bg-[#D4AF37]/90"
+                  isSubmitting ? "bg-gray-400 cursor-not-allowed" : "bg-gold hover:bg-gold/90"
                 }`}
               >
                 {isSubmitting ? (

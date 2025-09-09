@@ -122,7 +122,7 @@ const Services = () => {
                 >
                   <IconComponent size={24} className="text-white sm:w-8 sm:h-8" />
                 </div>
-                <h3 className="text-lg sm:text-xl font-bold text-[#0A1D37] mb-2 sm:mb-3 group-hover:text-[#D4AF37] transition-colors duration-300 text-center sm:text-right">
+                <h3 className="text-lg sm:text-xl font-bold text-[#0A1D37] mb-2 sm:mb-3 group-hover:text-gold transition-colors duration-300 text-center sm:text-right">
                   {service.title}
                 </h3>
                 <p className="text-sm sm:text-base text-gray-600 leading-relaxed text-center sm:text-right">

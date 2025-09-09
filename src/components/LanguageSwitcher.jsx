@@ -29,8 +29,8 @@ const LanguageSwitcher = ({ isScrolled }) => {
         onClick={() => setIsOpen(!isOpen)}
         className={`flex items-center space-x-2 space-x-reverse px-3 py-2 rounded-lg transition-all duration-500 ${
           isScrolled
-            ? "text-[#0A1D37] hover:bg-black/5 hover:text-[#D4AF37]"
-            : "text-white hover:bg-white/20 hover:text-[#D4AF37]"
+            ? "text-[#0A1D37] hover:bg-black/5 hover:text-gold"
+            : "text-white hover:bg-white/20 hover:text-gold"
         }`}
       >
         <Globe size={18} />

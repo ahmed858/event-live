@@ -43,7 +43,7 @@ const Navbar = () => {
               initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
               className={`text-xl sm:text-2xl md:text-3xl font-bold transition-all duration-500 ${
-                isScrolled ? "text-[#0A1D37]" : "text-[#D4AF37]"
+                isScrolled ? "text-[#0A1D37]" : "text-gold"
               }`}
             >
               EventLive
@@ -60,7 +60,7 @@ const Navbar = () => {
                   initial={{ opacity: 0, y: -20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: index * 0.1 }}
-                  className={`text-sm lg:text-base font-medium transition-all duration-500 hover:text-[#D4AF37] px-2 py-1 rounded-md ${
+                  className={`text-sm lg:text-base font-medium transition-all duration-500 hover:text-gold px-2 py-1 rounded-md ${
                     isScrolled ? "text-[#0A1D37] hover:bg-black/5" : "text-white hover:bg-white/10"
                   }`}
                 >
@@ -78,7 +78,7 @@ const Navbar = () => {
               href="tel:0536753679"
               initial={{ opacity: 0, x: 20 }}
               animate={{ opacity: 1, x: 0 }}
-              className={`flex items-center space-x-2 space-x-reverse text-sm transition-all duration-500 hover:text-[#D4AF37] px-2 py-1 rounded-md ${
+              className={`flex items-center space-x-2 space-x-reverse text-sm transition-all duration-500 hover:text-gold px-2 py-1 rounded-md ${
                 isScrolled ? "text-[#0A1D37] hover:bg-black/5" : "text-white hover:bg-white/10"
               }`}
             >
@@ -91,7 +91,7 @@ const Navbar = () => {
               initial={{ opacity: 0, x: 20 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ delay: 0.1 }}
-              className={`flex items-center space-x-2 space-x-reverse text-sm transition-all duration-500 hover:text-[#D4AF37] px-2 py-1 rounded-md ${
+              className={`flex items-center space-x-2 space-x-reverse text-sm transition-all duration-500 hover:text-gold px-2 py-1 rounded-md ${
                 isScrolled ? "text-[#0A1D37] hover:bg-black/5" : "text-white hover:bg-white/10"
               }`}
             >
@@ -133,7 +133,7 @@ const Navbar = () => {
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: index * 0.1 }}
                   onClick={() => setIsOpen(false)}
-                  className="block text-[#0A1D37] hover:text-[#D4AF37] transition-colors duration-300 font-medium py-2 px-2 rounded-md hover:bg-gray-50 touch-manipulation"
+                  className="block text-[#0A1D37] hover:text-gold transition-colors duration-300 font-medium py-2 px-2 rounded-md hover:bg-gray-50 touch-manipulation"
                 >
                   {item.name}
                 </motion.a>
@@ -141,14 +141,14 @@ const Navbar = () => {
               <div className="pt-3 border-t border-gray-200 space-y-3">
                 <a
                   href="tel:0536753679"
-                  className="flex items-center space-x-2 space-x-reverse text-[#0A1D37] hover:text-[#D4AF37] transition-colors duration-300 py-2 px-2 rounded-md hover:bg-gray-50 touch-manipulation"
+                  className="flex items-center space-x-2 space-x-reverse text-[#0A1D37] hover:text-gold transition-colors duration-300 py-2 px-2 rounded-md hover:bg-gray-50 touch-manipulation"
                 >
                   <Phone size={16} />
                   <span>0536753679</span>
                 </a>
                 <a
                   href="mailto:eventliveksa@gmail.com"
-                  className="flex items-center space-x-2 space-x-reverse text-[#0A1D37] hover:text-[#D4AF37] transition-colors duration-300 py-2 px-2 rounded-md hover:bg-gray-50 touch-manipulation break-all"
+                  className="flex items-center space-x-2 space-x-reverse text-[#0A1D37] hover:text-gold transition-colors duration-300 py-2 px-2 rounded-md hover:bg-gray-50 touch-manipulation break-all"
                 >
                   <Mail size={16} />
                   <span>eventliveksa@gmail.com</span>
