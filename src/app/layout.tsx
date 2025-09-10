@@ -33,7 +33,7 @@ export default async function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="font-sans antialiased pt-14 sm:pt-16 md:pt-20">
+      <body className="font-sans antialiased">
         <NextIntlClientProvider>
           <Navbar />
           {children}

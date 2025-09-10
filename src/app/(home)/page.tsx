@@ -15,7 +15,7 @@ export default function Home() {
     <div className="min-h-screen bg-white">
       <Hero />
       <Services />
-      <Portfolio />
+      {/* <Portfolio /> */}
       <Process />
       <VideoHighlights />
       <Testimonials />

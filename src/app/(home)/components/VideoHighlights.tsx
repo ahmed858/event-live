@@ -15,10 +15,11 @@ import {
   QIDDIYA_PROJECT_OPENING_CEREMONY_WITH_FIREWORKS,
   RIYADH_SEASON_FESTIVAL_WITH_LIGHTS_AND_ENTERTAINME,
 } from "@/Constants";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 
 const VideoHighlights = () => {
   const t = useTranslations();
+   const locale = useLocale();
   const videoRefs = useRef([]);
 
   const videos = [
@@ -112,7 +113,7 @@ const VideoHighlights = () => {
               },
             }}
             className="video-highlights-swiper"
-            dir={document.documentElement.dir || "ltr"}
+            dir={locale || "ltr"}
           >
             {videos.map((video, index) => (
               <SwiperSlide key={video.id}>
