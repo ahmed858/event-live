@@ -3,7 +3,6 @@ import { motion } from "framer-motion";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination, Autoplay } from "swiper/modules";
 import { Star, Quote } from "lucide-react";
-import { useTranslation } from "react-i18next";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
@@ -14,9 +13,10 @@ import {
   PROFESSIONAL_SAUDI_EXECUTIVE_HEADSHOT,
   PROFESSIONAL_SAUDI_WOMAN_EXECUTIVE_HEADSHOT,
 } from "@/Constants";
+import { useTranslations } from "next-intl";
 
 const Testimonials = () => {
-  const { t } = useTranslation();
+  const t = useTranslations();
 
   const testimonials = [
     {

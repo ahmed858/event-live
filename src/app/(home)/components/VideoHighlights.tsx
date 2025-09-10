@@ -5,7 +5,6 @@ import { motion } from "framer-motion";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination, Autoplay } from "swiper/modules";
 import { Play } from "lucide-react";
-import { useTranslation } from "react-i18next";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
@@ -16,9 +15,10 @@ import {
   QIDDIYA_PROJECT_OPENING_CEREMONY_WITH_FIREWORKS,
   RIYADH_SEASON_FESTIVAL_WITH_LIGHTS_AND_ENTERTAINME,
 } from "@/Constants";
+import { useTranslations } from "next-intl";
 
 const VideoHighlights = () => {
-  const { t } = useTranslation();
+  const t = useTranslations();
   const videoRefs = useRef([]);
 
   const videos = [

@@ -1,4 +1,6 @@
 /** @type {import('next').NextConfig} */
+import createNextIntlPlugin from 'next-intl/plugin';
+
 const nextConfig = {
   eslint: {
     ignoreDuringBuilds: true,
@@ -11,4 +13,9 @@ const nextConfig = {
   },
 }
 
-export default nextConfig
+const withNextIntl = createNextIntlPlugin(
+  // Specify a custom path here
+  // './somewhere/else/request.ts'
+);
+
+export default withNextIntl(nextConfig);

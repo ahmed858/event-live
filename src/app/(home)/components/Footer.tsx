@@ -9,10 +9,10 @@ import {
   Youtube,
   Linkedin,
 } from "lucide-react";
-import { useTranslation } from "react-i18next";
+import { useTranslations } from "next-intl";
 
 const Footer = () => {
-  const { t } = useTranslation();
+  const t = useTranslations();
   const currentYear = new Date().getFullYear();
 
   const footerLinks = {

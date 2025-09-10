@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, Play, ZoomIn } from "lucide-react";
-import { useTranslation } from "react-i18next";
 import {
   CORPORATE_EVENT_OPENING_CEREMONY_WITH_EXECUTIVES_A,
   MODERN_LUXURY_RESIDENTIAL_DEVELOPMENT_AERIAL_PHOTO,
@@ -13,9 +12,10 @@ import {
   SHOPPING_FESTIVAL_WITH_COLORFUL_DECORATIONS_AND_CR,
   TRADITIONAL_SAUDI_CULTURAL_FESTIVAL_WITH_PERFORMER,
 } from "@/Constants";
+import { useTranslations } from "next-intl";
 
 const Portfolio = () => {
-  const { t } = useTranslation();
+  const t = useTranslations();
   const [selectedCategory, setSelectedCategory] = useState(
     t("portfolio.categories.all")
   );

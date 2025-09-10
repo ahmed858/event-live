@@ -1,12 +1,16 @@
 "use client";
 
-import { useState } from "react";
-import { useTranslation } from "react-i18next";
+import { useState, useTransition } from "react";
 import { Globe } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import { useLocale, useTranslations } from "next-intl";
+import { Locale } from "@/i18n/config";
+import { setUserLocale } from "@/services/locale";
 
-const LanguageSwitcher = ({ isScrolled }) => {
-  const { i18n } = useTranslation();
+const LanguageSwitcher = ({ isScrolled }: { isScrolled: boolean }) => {
+  const locale = useLocale();
+  const [isPending, startTransition] = useTransition();
+
   const [isOpen, setIsOpen] = useState(false);
 
   const languages = [
@@ -15,12 +19,13 @@ const LanguageSwitcher = ({ isScrolled }) => {
   ];
 
   const currentLanguage =
-    languages.find((lang) => lang.code === i18n.language) || languages[0];
+    languages.find((lang) => lang.code === locale) || languages[0];
 
-  const changeLanguage = (langCode) => {
-    i18n.changeLanguage(langCode);
-    document.documentElement.dir = langCode === "ar" ? "rtl" : "ltr";
-    document.documentElement.lang = langCode;
+  const changeLanguage = (langCode: string) => {
+    const locale = langCode as Locale;
+    startTransition(() => {
+      setUserLocale(locale);
+    });
     setIsOpen(false);
   };
 
@@ -51,7 +56,7 @@ const LanguageSwitcher = ({ isScrolled }) => {
                 key={language.code}
                 onClick={() => changeLanguage(language.code)}
                 className={`w-full px-4 py-3 text-left hover:bg-gray-50 transition-colors duration-200 flex items-center gap-x-3 justify-between ${
-                  i18n.language === language.code
+                  locale === language.code
                     ? "bg-[#0A1D37]/5 text-[#0A1D37]"
                     : "text-gray-700"
                 }`}

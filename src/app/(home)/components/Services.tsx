@@ -1,10 +1,18 @@
-"use client"
-import { motion } from "framer-motion"
-import { Building, Music, Flag, Scissors, Users, Home, ShoppingBag } from "lucide-react"
-import { useTranslation } from "react-i18next"
+"use client";
+import { motion } from "framer-motion";
+import {
+  Building,
+  Music,
+  Flag,
+  Scissors,
+  Users,
+  Home,
+  ShoppingBag,
+} from "lucide-react";
+import { useTranslations } from "next-intl";
 
 const Services = () => {
-  const { t } = useTranslation()
+  const t = useTranslations();
 
   const services = [
     {
@@ -55,7 +63,7 @@ const Services = () => {
       description: t("services.advertising.description"),
       color: "bg-pink-500",
     },
-  ]
+  ];
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -66,7 +74,7 @@ const Services = () => {
         delayChildren: 0.2,
       },
     },
-  }
+  };
 
   const itemVariants = {
     hidden: { opacity: 0, y: 30 },
@@ -78,7 +86,7 @@ const Services = () => {
         ease: "easeOut",
       },
     },
-  }
+  };
 
   return (
     <section id="services" className="py-12 sm:py-16 lg:py-20 bg-gray-50">
@@ -106,7 +114,7 @@ const Services = () => {
           className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6"
         >
           {services.map((service, index) => {
-            const IconComponent = service.icon
+            const IconComponent = service.icon;
             return (
               <motion.div
                 key={index}
@@ -120,7 +128,10 @@ const Services = () => {
                 <div
                   className={`w-12 h-12 sm:w-16 sm:h-16 ${service.color} rounded-lg flex items-center justify-center mb-3 sm:mb-4 group-hover:scale-110 transition-transform duration-300 mx-auto sm:mx-0`}
                 >
-                  <IconComponent size={24} className="text-white sm:w-8 sm:h-8" />
+                  <IconComponent
+                    size={24}
+                    className="text-white sm:w-8 sm:h-8"
+                  />
                 </div>
                 <h3 className="text-lg sm:text-xl font-bold text-[#0A1D37] mb-2 sm:mb-3 group-hover:text-gold transition-colors duration-300 text-center sm:text-right">
                   {service.title}
@@ -129,7 +140,7 @@ const Services = () => {
                   {service.description}
                 </p>
               </motion.div>
-            )
+            );
           })}
         </motion.div>
 
@@ -145,12 +156,14 @@ const Services = () => {
             <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-[#0A1D37] mb-3 sm:mb-4">
               {t("services.location.title")}
             </h3>
-            <p className="text-base sm:text-lg text-gray-600 leading-relaxed">{t("services.location.description")}</p>
+            <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
+              {t("services.location.description")}
+            </p>
           </div>
         </motion.div>
       </div>
     </section>
-  )
-}
+  );
+};
 
-export default Services
+export default Services;

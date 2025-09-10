@@ -1,22 +1,30 @@
 "use client";
 
-import { useState } from "react";
 import { motion } from "framer-motion";
 import {
-  Phone,
+  Calendar,
   Mail,
   MapPin,
+  MessageSquare,
+  Phone,
   Send,
   Upload,
-  Calendar,
   User,
-  MessageSquare,
 } from "lucide-react";
-import { useTranslation } from "react-i18next";
+import { useTranslations } from "next-intl";
+import { useState } from "react";
 
 const Contact = () => {
-  const { t } = useTranslation();
-  const [formData, setFormData] = useState({
+  const t = useTranslations();
+  const [formData, setFormData] = useState<{
+    name: string;
+    email: string;
+    phone: string;
+    eventType: string;
+    eventDate: string;
+    details: string;
+    file: File | null;
+  }>({
     name: "",
     email: "",
     phone: "",
@@ -40,7 +48,7 @@ const Contact = () => {
     t("contact.form.eventTypes.other"),
   ];
 
-  const handleInputChange = (e) => {
+  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const { name, value } = e.target;
     setFormData((prev) => ({
       ...prev,
@@ -48,15 +56,15 @@ const Contact = () => {
     }));
   };
 
-  const handleFileChange = (e) => {
-    const file = e.target.files[0];
+  const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files ? e.target.files[0] : null;
     setFormData((prev) => ({
       ...prev,
       file: file,
     }));
   };
 
-  const handleSubmit = async (e) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setIsSubmitting(true);
 
@@ -214,12 +222,16 @@ const Contact = () => {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 mb-4 sm:mb-6">
                 <div>
-                  <label className="block text-[#0A1D37] font-medium mb-2 text-sm sm:text-base">
+                  <label
+                    htmlFor="name"
+                    className="block text-[#0A1D37] font-medium mb-2 text-sm sm:text-base"
+                  >
                     <User size={16} className="inline ml-2 sm:w-4 sm:h-4" />
                     {t("contact.form.name.label")} *
                   </label>
                   <input
                     type="text"
+                    id="name"
                     name="name"
                     value={formData.name}
                     onChange={handleInputChange}
@@ -228,14 +240,17 @@ const Contact = () => {
                     placeholder={t("contact.form.name.placeholder")}
                   />
                 </div>
-
                 <div>
-                  <label className="block text-[#0A1D37] font-medium mb-2 text-sm sm:text-base">
+                  <label
+                    htmlFor="email"
+                    className="block text-[#0A1D37] font-medium mb-2 text-sm sm:text-base"
+                  >
                     <Mail size={16} className="inline ml-2 sm:w-4 sm:h-4" />
                     {t("contact.form.email.label")} *
                   </label>
                   <input
                     type="email"
+                    id="email"
                     name="email"
                     value={formData.email}
                     onChange={handleInputChange}
@@ -245,63 +260,72 @@ const Contact = () => {
                   />
                 </div>
               </div>
-
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 mb-4 sm:mb-6">
-                <div>
-                  <label className="block text-[#0A1D37] font-medium mb-2 text-sm sm:text-base">
-                    <Phone size={16} className="inline ml-2 sm:w-4 sm:h-4" />
-                    {t("contact.form.phone.label")} *
-                  </label>
-                  <input
-                    type="tel"
-                    name="phone"
-                    value={formData.phone}
-                    onChange={handleInputChange}
-                    required
-                    className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent transition-all duration-300 text-sm sm:text-base"
-                    placeholder={t("contact.form.phone.placeholder")}
-                  />
-                </div>
-
-                <div>
-                  <label className="block text-[#0A1D37] font-medium mb-2 text-sm sm:text-base">
-                    {t("contact.form.eventType.label")} *
-                  </label>
-                  <select
-                    name="eventType"
-                    value={formData.eventType}
-                    onChange={handleInputChange}
-                    required
-                    className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent transition-all duration-300 text-sm sm:text-base"
-                  >
-                    <option value="">
-                      {t("contact.form.eventType.placeholder")}
-                    </option>
-                    {eventTypes.map((type) => (
-                      <option key={type} value={type}>
-                        {type}
-                      </option>
-                    ))}
-                  </select>
-                </div>
+              <div>
+                <label
+                  htmlFor="phone"
+                  className="block text-[#0A1D37] font-medium mb-2 text-sm sm:text-base"
+                >
+                  <Phone size={16} className="inline ml-2 sm:w-4 sm:h-4" />
+                  {t("contact.form.phone.label")} *
+                </label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  value={formData.phone}
+                  onChange={handleInputChange}
+                  required
+                  className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent transition-all duration-300 text-sm sm:text-base"
+                  placeholder={t("contact.form.phone.placeholder")}
+                />
               </div>
-
+              <div>
+                <label
+                  htmlFor="eventType"
+                  className="block text-[#0A1D37] font-medium mb-2 text-sm sm:text-base"
+                >
+                  {t("contact.form.eventType.label")} *
+                </label>
+                <select
+                  id="eventType"
+                  name="eventType"
+                  value={formData.eventType}
+                  onChange={handleInputChange}
+                  required
+                  className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent transition-all duration-300 text-sm sm:text-base"
+                >
+                  <option value="">
+                    {t("contact.form.eventType.placeholder")}
+                  </option>
+                  {eventTypes.map((type) => (
+                    <option key={type} value={type}>
+                      {type}
+                    </option>
+                  ))}
+                </select>
+              </div>
               <div className="mb-4 sm:mb-6">
-                <label className="block text-[#0A1D37] font-medium mb-2 text-sm sm:text-base">
+                <label
+                  htmlFor="eventDate"
+                  className="block text-[#0A1D37] font-medium mb-2 text-sm sm:text-base"
+                >
                   <Calendar size={16} className="inline ml-2 sm:w-4 sm:h-4" />
                   {t("contact.form.eventDate.label")}
                 </label>
                 <input
                   type="date"
+                  id="eventDate"
                   name="eventDate"
                   value={formData.eventDate}
                   onChange={handleInputChange}
                   className="w-full px-3 sm:px-4 py-2 sm:py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gold focus:border-transparent transition-all duration-300 text-sm sm:text-base"
                 />
               </div>
-
               <div className="mb-4 sm:mb-6">
-                <label className="block text-[#0A1D37] font-medium mb-2 text-sm sm:text-base">
+                <label
+                  htmlFor="details"
+                  className="block text-[#0A1D37] font-medium mb-2 text-sm sm:text-base"
+                >
                   <MessageSquare
                     size={16}
                     className="inline ml-2 sm:w-4 sm:h-4"
@@ -309,6 +333,7 @@ const Contact = () => {
                   {t("contact.form.details.label")} *
                 </label>
                 <textarea
+                  id="details"
                   name="details"
                   value={formData.details}
                   onChange={handleInputChange}
@@ -318,15 +343,18 @@ const Contact = () => {
                   placeholder={t("contact.form.details.placeholder")}
                 />
               </div>
-
               <div className="mb-4 sm:mb-6">
-                <label className="block text-white font-medium mb-2 bg-[#0A1D37]/90 px-2 py-1 rounded text-sm sm:text-base">
+                <label
+                  htmlFor="file"
+                  className="block text-white font-medium mb-2 bg-[#0A1D37]/90 px-2 py-1 rounded text-sm sm:text-base"
+                >
                   <Upload size={16} className="inline ml-2 sm:w-4 sm:h-4" />
                   {t("contact.form.file.label")}
                 </label>
                 <div className="relative">
                   <input
                     type="file"
+                    id="file"
                     onChange={handleFileChange}
                     accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"
                     className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
@@ -372,6 +400,7 @@ const Contact = () => {
                 )}
               </motion.button>
             </form>
+            {/* Closing tag for motion.div added below */}
           </motion.div>
         </div>
       </div>

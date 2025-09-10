@@ -1,34 +1,35 @@
 "use client";
+
 import CountUp from "@/components/ui/count-up";
 import { PROFESSIONAL_EVENT_PHOTOGRAPHY_SETUP_WITH_CAMERAS } from "@/Constants";
 import { motion } from "framer-motion";
-import { Play, ArrowLeft } from "lucide-react";
-import { useTranslation } from "react-i18next";
+import { ArrowLeft, Play } from "lucide-react";
+import { useTranslations } from "next-intl";
 
-const Hero = () => {
-  const { t } = useTranslation();
+export default function Hero() {
+  const t = useTranslations();
 
   const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
+    visible: () => ({
       opacity: 1,
       transition: {
         staggerChildren: 0.3,
         delayChildren: 0.2,
       },
-    },
+    }),
+    invisible: () => ({ opacity: 0 }),
   };
 
   const itemVariants = {
-    hidden: { opacity: 0, y: 30 },
-    visible: {
+    visible: () => ({
       opacity: 1,
       y: 0,
       transition: {
         duration: 0.8,
         ease: "easeOut",
       },
-    },
+    }),
+    invisible: () => ({ opacity: 0, y: 30 }),
   };
 
   return (
@@ -45,7 +46,7 @@ const Hero = () => {
           className="w-full h-full object-cover"
         />
       </div>
-      <div className="relative z-20 xl:max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center  py-14 sm:py-16 md:py-20">
+      <div className="relative z-20 xl:max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-14 sm:py-16 md:py-20">
         <motion.div
           variants={containerVariants}
           initial="hidden"
@@ -55,7 +56,7 @@ const Hero = () => {
           {/* Main Headline */}
           <motion.h1
             variants={itemVariants}
-            className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-4 sm:mb-6 leading-tight text-white drop-shadow-[3px_3px_6px_rgba(0,0,0,0.9)] px-2"
+            className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold mb-4 sm:mb-6 leading-tight text-white drop-shadow-[3px_3px_6px_rgba(0,0,0,0.9)] px-2"
           >
             {t("hero.title.line1")}
             <br />
@@ -183,6 +184,4 @@ const Hero = () => {
       </motion.div>
     </section>
   );
-};
-
-export default Hero;
+}
