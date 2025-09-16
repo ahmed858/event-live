@@ -15,11 +15,11 @@ import {
   QIDDIYA_PROJECT_OPENING_CEREMONY_WITH_FIREWORKS,
   RIYADH_SEASON_FESTIVAL_WITH_LIGHTS_AND_ENTERTAINME,
 } from "@/Constants";
-import { useLocale, useTranslations } from "next-intl";
+import { useLocale, useTranslation } from "@/hooks/useTranslation";
 
 const VideoHighlights = () => {
-  const t = useTranslations();
-   const locale = useLocale();
+  const {t} = useTranslation();
+  const { locale } = useLocale()
   const videoRefs = useRef([]);
 
   const videos = [

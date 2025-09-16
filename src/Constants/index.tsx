@@ -6,10 +6,6 @@ export const INTERNATIONAL_BOOK_FAIR_WITH_VISITORS_AND_DISPLAYS =
   "/assets/international-book-fair-with-visitors-and-displays.jpg";
 export const MODERN_LUXURY_RESIDENTIAL_DEVELOPMENT_AERIAL_PHOTO =
   "/assets/modern-luxury-residential-development-aerial-photo.jpg";
-export const PLACEHOLDER_LOGO_PNG = "/assets/placeholder-logo.png";
-export const PLACEHOLDER_LOGO_SVG = "/assets/placeholder-logo.svg";
-export const PLACEHOLDER_USER_JPG = "/assets/placeholder-user.jpg";
-export const PLACEHOLDER_JPG = "/assets/placeholder.jpg";
 export const PLACEHOLDER_SVG = "/assets/placeholder.svg";
 export const PROFESSIONAL_BOOK_FAIR_PHOTOGRAPHY_WITH_VISITORS_A =
   "/assets/professional-book-fair-photography-with-visitors-a.jpg";

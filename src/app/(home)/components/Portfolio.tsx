@@ -12,10 +12,10 @@ import {
   SHOPPING_FESTIVAL_WITH_COLORFUL_DECORATIONS_AND_CR,
   TRADITIONAL_SAUDI_CULTURAL_FESTIVAL_WITH_PERFORMER,
 } from "@/Constants";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "@/hooks/useTranslation";
 
 const Portfolio = () => {
-  const t = useTranslations();
+  const {t} = useTranslation();
   const [selectedCategory, setSelectedCategory] = useState(
     t("portfolio.categories.all")
   );

@@ -1,11 +1,11 @@
 "use client";
 
 import { motion, AnimatePresence } from "framer-motion";
-import { useTranslations } from 'next-intl';
 import { X, Calendar, MapPin, Users, Camera, Video, Monitor, Play } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { PLACEHOLDER_SVG } from "@/Constants";
 import { PortfolioItem } from "../types";
+import { useTranslation } from "@/hooks/useTranslation";
 
 interface PortfolioModalProps {
   item: PortfolioItem | null;
@@ -20,8 +20,8 @@ const getServiceIcon = (service: string) => {
 };
 
 export const PortfolioModal = ({ item, onClose }: PortfolioModalProps) => {
-  const t = useTranslations('portfolio');
-  
+  const { t } = useTranslation('portfolio');
+
   if (!item) return null;
 
   return (

@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { Search, X } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "@/hooks/useTranslation";
 
 interface FAQSearchProps {
   searchTerm: string;
@@ -13,8 +13,8 @@ interface FAQSearchProps {
 }
 
 export const FAQSearch = ({ searchTerm, onSearchChange, resultCount }: FAQSearchProps) => {
-  const t = useTranslations('faq.search');
-  
+  const { t } = useTranslation('faq.search');
+
   return (
     <section className="py-8 bg-gradient-to-r from-white via-neutralBg/30 to-white border-b border-actionAlt/20">
       <div className="container-custom">

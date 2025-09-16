@@ -13,10 +13,10 @@ import {
   PROFESSIONAL_SAUDI_EXECUTIVE_HEADSHOT,
   PROFESSIONAL_SAUDI_WOMAN_EXECUTIVE_HEADSHOT,
 } from "@/Constants";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "@/hooks/useTranslation";
 
 const Testimonials = () => {
-  const t = useTranslations();
+  const {t} = useTranslation();
 
   const testimonials = [
     {

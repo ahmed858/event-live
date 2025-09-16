@@ -1,16 +1,13 @@
 "use client";
 
-import { useState, useTransition } from "react";
+import { useState } from "react";
 import { Globe } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslation } from "@/hooks/useTranslation";
 import { Locale } from "@/i18n/config";
-import { setUserLocale } from "@/services/locale";
 
 const LanguageSwitcher = ({ isScrolled }: { isScrolled: boolean }) => {
-  const locale = useLocale();
-  const [isPending, startTransition] = useTransition();
-
+  const { locale, setLocale } = useTranslation();
   const [isOpen, setIsOpen] = useState(false);
 
   const languages = [
@@ -22,10 +19,7 @@ const LanguageSwitcher = ({ isScrolled }: { isScrolled: boolean }) => {
     languages.find((lang) => lang.code === locale) || languages[0];
 
   const changeLanguage = (langCode: string) => {
-    const locale = langCode as Locale;
-    startTransition(() => {
-      setUserLocale(locale);
-    });
+    setLocale(langCode);
     setIsOpen(false);
   };
 

@@ -2,8 +2,8 @@
 
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { useTranslations } from "next-intl";
 import { FAQCategory } from "../types";
+import { useTranslation } from "@/hooks/useTranslation";
 
 interface FAQCategoriesProps {
   categories: FAQCategory[];
@@ -16,8 +16,8 @@ export const FAQCategories = ({
   selectedCategory, 
   onCategorySelect 
 }: FAQCategoriesProps) => {
-  const t = useTranslations('faq.categories');
-  
+  const { t } = useTranslation('faq.categories');
+
   return (
     <section className="py-12 bg-gradient-to-r from-neutralBg via-white to-neutralBg border-b border-actionAlt/20">
       <div className="container-custom">

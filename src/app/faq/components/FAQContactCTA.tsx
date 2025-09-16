@@ -4,11 +4,11 @@ import { motion } from "framer-motion";
 import { Phone, Mail, MessageCircle, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "@/hooks/useTranslation";
 
 export const FAQContactCTA = () => {
-  const t = useTranslations('faq.contact');
-  
+  const { t } = useTranslation('faq.contact');
+
   return (
     <section className="py-16 bg-gradient-to-br from-primary via-primary/95 to-primary/80 relative overflow-hidden">
       {/* Decorative Elements */}

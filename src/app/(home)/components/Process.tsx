@@ -1,10 +1,10 @@
 "use client";
+import { useTranslation } from "@/hooks/useTranslation";
 import { motion } from "framer-motion";
 import { MessageCircle, Calendar, Camera } from "lucide-react";
-import { useTranslations } from "next-intl";
 
 const Process = () => {
-  const t = useTranslations();
+  const {t} = useTranslation();
 
   const steps = [
     {

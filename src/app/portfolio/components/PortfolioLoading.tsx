@@ -1,11 +1,11 @@
 "use client";
 
+import { useTranslation } from "@/hooks/useTranslation";
 import { motion } from "framer-motion";
-import { useTranslations } from 'next-intl';
 
 export const PortfolioLoading = () => {
-  const t = useTranslations('portfolio');
-  
+  const { t } = useTranslation('portfolio');
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-neutralBg via-white to-neutralBg flex items-center justify-center">
       <motion.div className="text-center">

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import { useTranslations } from 'next-intl';
+import { useTranslation } from '@/hooks/useTranslation';
 import { FAQItem } from "./types";
 import { faqCategories } from "./data";
 import {
@@ -15,15 +15,15 @@ import {
 export default function FAQ() {
   const [selectedCategory, setSelectedCategory] = useState("All");
   const [searchTerm, setSearchTerm] = useState("");
-  const t = useTranslations('faq');
+  const { t, tRaw } = useTranslation('faq');
 
   // Get FAQ data from translations
   const getFAQsByCategory = () => {
     try {
-      const general = t.raw('list.questions.general') || [];
-      const services = t.raw('list.questions.services') || [];
-      const technical = t.raw('list.questions.technical') || [];
-      const pricing = t.raw('list.questions.pricing') || [];
+      const general = tRaw('list.questions.general') || [];
+      const services = tRaw('list.questions.services') || [];
+      const technical = tRaw('list.questions.technical') || [];
+      const pricing = tRaw('list.questions.pricing') || [];
       
       return [
         ...general.map((item: any, index: number) => ({ ...item, id: index + 1, category: 'general' })),

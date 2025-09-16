@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { useTranslations } from 'next-intl';
+import { useTranslation } from '@/hooks/useTranslation';
 import { PortfolioItem, ViewMode, SortBy } from "./types";
 import { portfolioItems, categoryKeys } from "./data";
 import { usePortfolioItems } from "./utils";
@@ -14,7 +14,7 @@ import {
 } from "./components";
 
 export default function Portfolio() {
-  const t = useTranslations('portfolio');
+  const { t } = useTranslation('portfolio');
   const translatedItems = usePortfolioItems();
   
   const [selectedCategory, setSelectedCategory] = useState("all");

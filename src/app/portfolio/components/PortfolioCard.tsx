@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { useTranslations } from 'next-intl';
+import { useTranslation } from '@/hooks/useTranslation';
 import { Calendar, MapPin, Users, Camera, Video, Monitor, Play, ZoomIn } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
@@ -31,7 +31,7 @@ const getTypeIcon = (type: string) => {
 };
 
 export const PortfolioCard = ({ item, index, viewMode, onClick }: PortfolioCardProps) => {
-  const t = useTranslations('portfolio');
+  const { t } = useTranslation('portfolio');
   
   return (
     <motion.div

@@ -4,12 +4,12 @@ import { motion } from "framer-motion";
 import { ArrowLeft, Camera, Video, Monitor } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useRouter } from "next/navigation";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "@/hooks/useTranslation";
 
 export const PortfolioHeader = () => {
   const router = useRouter();
-  const t = useTranslations('portfolio.header');
-  const tNav = useTranslations('nav');
+  const { t } = useTranslation('portfolio.header');
+  const { t: tNav } = useTranslation('nav');
 
   return (
     <section className="relative py-20 md:py-32 bg-gradient-to-br from-primary via-primary/95 to-primary/80 overflow-hidden">

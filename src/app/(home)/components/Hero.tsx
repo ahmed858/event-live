@@ -4,10 +4,10 @@ import CountUp from "@/components/ui/count-up";
 import { PROFESSIONAL_EVENT_PHOTOGRAPHY_SETUP_WITH_CAMERAS } from "@/Constants";
 import { motion } from "framer-motion";
 import { ArrowLeft, Play } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "@/hooks/useTranslation";
 
 export default function Hero() {
-  const t = useTranslations();
+  const { t } = useTranslation();
 
   const containerVariants = {
     visible: () => ({

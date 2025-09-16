@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslation } from "@/hooks/useTranslation";
 import { motion } from "framer-motion";
 import {
   Calendar,
@@ -11,11 +12,10 @@ import {
   Upload,
   User,
 } from "lucide-react";
-import { useTranslations } from "next-intl";
 import { useState } from "react";
 
 const Contact = () => {
-  const t = useTranslations();
+  const {t} = useTranslation();
   const [formData, setFormData] = useState<{
     name: string;
     email: string;

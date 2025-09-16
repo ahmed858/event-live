@@ -1,9 +1,9 @@
 "use client";
 
 import { motion, AnimatePresence } from "framer-motion";
-import { useTranslations } from 'next-intl';
 import { PortfolioCard } from "./PortfolioCard";
 import { PortfolioItem, ViewMode } from "../types";
+import { useTranslation } from "@/hooks/useTranslation";
 
 interface PortfolioGridProps {
   items: PortfolioItem[];
@@ -12,8 +12,8 @@ interface PortfolioGridProps {
 }
 
 export const PortfolioGrid = ({ items, viewMode, onItemClick }: PortfolioGridProps) => {
-  const t = useTranslations('portfolio');
-  
+  const { t } = useTranslation('portfolio');
+
   if (items.length === 0) {
     return (
       <motion.div

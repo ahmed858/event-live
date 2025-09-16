@@ -1,11 +1,11 @@
-import { useTranslations } from "next-intl";
+import { useTranslation } from "@/hooks/useTranslation";
 import { portfolioItems } from "./data";
 
 /**
  * Hook to get translated portfolio items
  */
 export function usePortfolioItems() {
-  const t = useTranslations("portfolio.items");
+  const { tRaw } = useTranslation("portfolio.items");
 
   return portfolioItems.map((item) => {
     // For items that have translation keys
@@ -20,18 +20,20 @@ export function usePortfolioItems() {
       ].includes(item.title)
     ) {
       try {
-        const translatedItem = t.raw(item.title);
-        return {
-          ...item,
-          title: translatedItem.title,
-          description: translatedItem.description,
-          date: translatedItem.date,
-          location: translatedItem.location,
-          services: translatedItem.services,
-        };
+        const translatedItem = tRaw(item.title);
+        if (translatedItem && typeof translatedItem === "object") {
+          return {
+            ...item,
+            title: translatedItem.title || item.title,
+            description: translatedItem.description || item.description,
+            date: translatedItem.date || item.date,
+            location: translatedItem.location || item.location,
+            services: translatedItem.services || item.services,
+          };
+        }
       } catch (error) {
         // If translation doesn't exist, return original item
-        return item;
+        console.warn(`Translation not found for portfolio item: ${item.title}`);
       }
     }
 

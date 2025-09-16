@@ -1,4 +1,5 @@
 "use client";
+import { useTranslation } from "@/hooks/useTranslation";
 import { motion } from "framer-motion";
 import {
   Building,
@@ -9,10 +10,9 @@ import {
   Home,
   ShoppingBag,
 } from "lucide-react";
-import { useTranslations } from "next-intl";
 
 const Services = () => {
-  const t = useTranslations();
+  const {t} = useTranslation();
 
   const services = [
     {

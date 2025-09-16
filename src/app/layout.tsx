@@ -1,17 +1,15 @@
 import type React from "react";
 import "./globals.css";
-import { NextIntlClientProvider } from "next-intl";
-import { getLocale } from "next-intl/server";
+import Providers from "@/providers";
 import { Navbar } from "./(home)/components";
 
-export default async function RootLayout({
+export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  const locale = await getLocale();
   return (
-    <html lang={locale} dir={locale === "ar" ? "rtl" : "ltr"}>
+    <html lang="ar" dir="rtl">
       <head>
         <meta charSet="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -34,10 +32,10 @@ export default async function RootLayout({
         />
       </head>
       <body className="font-sans antialiased">
-        <NextIntlClientProvider>
+        <Providers>
           <Navbar />
           {children}
-        </NextIntlClientProvider>
+        </Providers>
       </body>
     </html>
   );

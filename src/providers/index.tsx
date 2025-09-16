@@ -1,9 +1,9 @@
-import { NextIntlClientProvider } from "next-intl";
+import { LocaleProvider } from './LocaleProvider';
 
 export default function Providers({ children }: { children: React.ReactNode }) {
   return (
-    <div>
-      <NextIntlClientProvider>{children}</NextIntlClientProvider>
-    </div>
+    <LocaleProvider>
+      {children}
+    </LocaleProvider>
   );
 }

@@ -4,11 +4,11 @@ import { motion } from "framer-motion";
 import { ArrowLeft, HelpCircle, MessageCircle, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useRouter } from "next/navigation";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "@/hooks/useTranslation";
 
 export const FAQHeader = () => {
   const router = useRouter();
-  const t = useTranslations('faq.header');
+  const { t } = useTranslation('faq.header');
 
   return (
     <section className="relative py-20 md:py-32 bg-gradient-to-br from-primary via-primary/95 to-primary/80 overflow-hidden">

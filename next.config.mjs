@@ -1,5 +1,4 @@
 /** @type {import('next').NextConfig} */
-import createNextIntlPlugin from 'next-intl/plugin';
 
 const nextConfig = {
   eslint: {
@@ -11,11 +10,16 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  // Enable static export for hosting on static file servers
+  output: 'export',
+  // Disable server-side features
+  trailingSlash: true,
+  // Configure for static hosting
+  basePath: '',
+  // Ensure all images are optimized for static export
+  experimental: {
+    // Remove any experimental server features
+  }
 }
 
-const withNextIntl = createNextIntlPlugin(
-  // Specify a custom path here
-  // './somewhere/else/request.ts'
-);
-
-export default withNextIntl(nextConfig);
+export default nextConfig;

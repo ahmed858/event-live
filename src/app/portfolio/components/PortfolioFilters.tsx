@@ -11,7 +11,7 @@ import {
   SelectTrigger, 
   SelectValue 
 } from "@/components/ui/select";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "@/hooks/useTranslation";
 import { ViewMode, SortBy } from "../types";
 
 interface PortfolioFiltersProps {
@@ -37,7 +37,7 @@ export const PortfolioFilters = ({
   viewMode,
   setViewMode
 }: PortfolioFiltersProps) => {
-  const t = useTranslations('portfolio');
+  const { t } = useTranslation('portfolio');
   
   return (
     <section className="py-12 bg-gradient-to-r from-white via-neutralBg to-white border-b border-gray-200">

@@ -4,8 +4,8 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown, Plus, Minus } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
-import { useTranslations } from "next-intl";
 import { FAQItem } from "../types";
+import { useTranslation } from "@/hooks/useTranslation";
 
 interface FAQListProps {
   items: FAQItem[];
@@ -154,23 +154,29 @@ const AnimatedAccordionItem = ({
 
 export const FAQList = ({ items, searchTerm }: FAQListProps) => {
   const [openItems, setOpenItems] = useState<Set<number>>(new Set());
-  const t = useTranslations('faq.list');
-  const tNoResults = useTranslations('faq.search.noResults');
-  const tFaq = useTranslations('faq');
+  const { t } = useTranslation('faq.list');
+  const { t: tNoResults } = useTranslation('faq.search.noResults');
+  const { tRaw } = useTranslation('faq');
 
   // Get FAQ data from translations
   const getFAQsByCategory = () => {
     try {
-      const general = tFaq.raw('list.questions.general') || [];
-      const services = tFaq.raw('list.questions.services') || [];
-      const technical = tFaq.raw('list.questions.technical') || [];
-      const pricing = tFaq.raw('list.questions.pricing') || [];
+      const general = tRaw('list.questions.general') || [];
+      const services = tRaw('list.questions.services') || [];
+      const technical = tRaw('list.questions.technical') || [];
+      const pricing = tRaw('list.questions.pricing') || [];
+      
+      // Ensure we got arrays
+      const generalArray = Array.isArray(general) ? general : [];
+      const servicesArray = Array.isArray(services) ? services : [];
+      const technicalArray = Array.isArray(technical) ? technical : [];
+      const pricingArray = Array.isArray(pricing) ? pricing : [];
       
       return [
-        ...general.map((item: any, index: number) => ({ ...item, id: index + 1, category: 'general' })),
-        ...services.map((item: any, index: number) => ({ ...item, id: index + 100, category: 'services' })),
-        ...technical.map((item: any, index: number) => ({ ...item, id: index + 200, category: 'technical' })),
-        ...pricing.map((item: any, index: number) => ({ ...item, id: index + 300, category: 'pricing' }))
+        ...generalArray.map((item: any, index: number) => ({ ...item, id: index + 1, category: 'general' })),
+        ...servicesArray.map((item: any, index: number) => ({ ...item, id: index + 100, category: 'services' })),
+        ...technicalArray.map((item: any, index: number) => ({ ...item, id: index + 200, category: 'technical' })),
+        ...pricingArray.map((item: any, index: number) => ({ ...item, id: index + 300, category: 'pricing' }))
       ];
     } catch (error) {
       console.warn('FAQ translations not found, falling back to provided items');

@@ -1,4 +1,5 @@
 "use client";
+import { useTranslation } from "@/hooks/useTranslation";
 import { motion } from "framer-motion";
 import {
   Phone,
@@ -9,10 +10,9 @@ import {
   Youtube,
   Linkedin,
 } from "lucide-react";
-import { useTranslations } from "next-intl";
 
 const Footer = () => {
-  const t = useTranslations();
+  const {t} = useTranslation();
   const currentYear = new Date().getFullYear();
 
   const footerLinks = {
