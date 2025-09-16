@@ -12,7 +12,7 @@ import {
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-white">
+    <>
       <Hero />
       <Services />
       {/* <Portfolio /> */}
@@ -20,7 +20,6 @@ export default function Home() {
       <VideoHighlights />
       <Testimonials />
       <Contact />
-      <Footer />
-    </div>
+    </>
   );
 }

@@ -178,9 +178,9 @@ const Footer = () => {
                 <input
                   type="email"
                   placeholder={t("footer.newsletter.placeholder")}
-                  className="px-4 py-2 bg-gray-700 text-white rounded-r-lg border-none focus:ring-2 focus:ring-gold focus:outline-none"
+                  className="px-4 py-2 bg-gray-700 text-white rtl:rounded-r-lg ltr:rounded-l-lg border-none focus:ring-2 focus:ring-gold focus:outline-none"
                 />
-                <button className="px-6 py-2 bg-gold text-primary font-medium rounded-l-lg hover:bg-gold/90 transition-colors duration-300">
+                <button className="px-6 py-2 bg-gold text-primary rtl:rounded-l-lg font-medium ltr:rounded-r-lg hover:bg-gold/90 transition-colors duration-300">
                   {t("footer.newsletter.subscribe")}
                 </button>
               </div>

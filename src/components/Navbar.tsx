@@ -5,7 +5,7 @@ import { Menu, X, Phone, Mail } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import LanguageSwitcher from "./LanguageSwitcher";
+import LanguageSwitcher from "../app/(home)/components/LanguageSwitcher";
 import { useTranslation } from "@/hooks/useTranslation";
 
 const Navbar = () => {

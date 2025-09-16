@@ -1,7 +1,8 @@
 import type React from "react";
 import "./globals.css";
 import Providers from "@/providers";
-import { Navbar } from "./(home)/components";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 
 export default function RootLayout({
   children,
@@ -31,10 +32,11 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="font-sans antialiased">
+      <body className="font-sans antialiased min-h-screen bg-white">
         <Providers>
           <Navbar />
           {children}
+          <Footer />
         </Providers>
       </body>
     </html>
