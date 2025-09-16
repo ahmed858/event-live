@@ -81,7 +81,10 @@
     "description": "Browse through a selection of our best work documenting various events",
     "header": {
       "title": "Our Distinguished Work",
-      "subtitle": "Explore our portfolio showcasing exceptional photography, videography, and live streaming across various events throughout Saudi Arabia"
+      "subtitle": "Explore our portfolio showcasing exceptional photography, videography, and live streaming across various events throughout Saudi Arabia",
+      "eventsDocumented": "Events Documented",
+      "professionalVideography": "Professional Videography",
+      "liveStreamingServices": "Live Streaming Services"
     },
     "filters": {
       "title": "Filter by Category",

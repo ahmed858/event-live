@@ -11,7 +11,7 @@ export const FAQHeader = () => {
   const { t } = useTranslation('faq.header');
 
   return (
-    <section className="relative py-20 md:py-32 bg-gradient-to-br from-primary via-primary/95 to-primary/80 overflow-hidden">
+    <section className="relative py-20 md:py-32 bg-gradient-to-br from-primary via-primary/95 to-primary/80 overflow-hidden min-h-screen flex items-center">
       {/* Background Pattern */}
       <div className="absolute inset-0 bg-[url('/assets/professional-business-conference-with-speakers-and.jpg')] bg-cover bg-center opacity-10" />
       <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/60 to-primary/80" />
@@ -28,14 +28,14 @@ export const FAQHeader = () => {
           animate={{ opacity: 1, y: 0 }}
           className="max-w-4xl mx-auto text-center text-white"
         >
-          <Button
+          {/* <Button
             variant="ghost"
             onClick={() => router.back()}
             className="mb-8 text-white/90 hover:text-white hover:bg-actionAlt/20 border border-white/20 hover:border-gold hover:shadow-lg hover:shadow-gold/20 transition-all duration-300"
           >
             <ArrowLeft className="w-4 h-4 mr-2" />
             {t('backButton')}
-          </Button>
+          </Button> */}
           
           <motion.div
             className="flex justify-center mb-6"

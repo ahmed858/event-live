@@ -9,10 +9,9 @@ import { useTranslation } from "@/hooks/useTranslation";
 export const PortfolioHeader = () => {
   const router = useRouter();
   const { t } = useTranslation('portfolio.header');
-  const { t: tNav } = useTranslation('nav');
 
   return (
-    <section className="relative py-20 md:py-32 bg-gradient-to-br from-primary via-primary/95 to-primary/80 overflow-hidden">
+    <section className="relative py-20 md:py-32 bg-gradient-to-br from-primary via-primary/95 to-primary/80 overflow-hidden min-h-screen flex flex-col justify-center">
       {/* Background Pattern */}
       <div className="absolute inset-0 bg-[url('/assets/professional-business-conference-with-speakers-and.jpg')] bg-cover bg-center opacity-10" />
       <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-transparent to-primary/50" />
@@ -23,14 +22,14 @@ export const PortfolioHeader = () => {
           animate={{ opacity: 1, y: 0 }}
           className="max-w-4xl mx-auto text-center text-white"
         >
-          <Button
+          {/* <Button
             variant="ghost"
             onClick={() => router.back()}
             className="mb-8 text-white/90 hover:text-white hover:bg-white/10 border border-white/20 hover:border-gold transition-all duration-300"
           >
             <ArrowLeft className="w-4 h-4 mr-2" />
             Back to {tNav('home')}
-          </Button>
+          </Button> */}
           
           <motion.h1 
             className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight"
@@ -58,15 +57,15 @@ export const PortfolioHeader = () => {
           >
             <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20">
               <Camera className="w-5 h-5 text-gold" />
-              <span>500+ Events Documented</span>
+              <span>500+ {t('eventsDocumented')}</span>
             </div>
             <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20">
               <Video className="w-5 h-5 text-gold" />
-              <span>Professional Videography</span>
+              <span>{t('professionalVideography')}</span>
             </div>
             <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20">
               <Monitor className="w-5 h-5 text-gold" />
-              <span>Live Streaming Services</span>
+              <span>{t('liveStreamingServices')}</span>
             </div>
           </motion.div>
         </motion.div>
