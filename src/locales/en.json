@@ -1,520 +1,524 @@
 {
-  "nav": {
-    "home": "Home",
-    "faq": "FAQ",
-    "services": "Services",
-    "portfolio": "Portfolio",
-    "process": "Process",
-    "contact": "Contact"
-  },
-  "hero": {
-    "backgroundAlt": "Professional photography and lighting equipment setup",
-    "title": {
-      "line1": "We Document Your Moment",
-      "line2": "And Deliver It in Sound and Vision"
-    },
-    "subtitle": "Professional photography, videography, and live streaming for festivals, conferences, national events, and more.",
-    "cta": {
-      "quote": "Request Quote",
-      "portfolio": "View Portfolio"
-    },
-    "stats": {
-      "events": "Events Documented",
-      "experience": "Years Experience",
-      "satisfaction": "Client Satisfaction"
-    }
-  },
-  "services": {
-    "title": "Our Distinguished Services",
-    "subtitle": "We offer a comprehensive range of photography and visual production services for all types of events",
-    "exhibitions": {
-      "title": "Exhibitions",
-      "description": "Professional photography for commercial and cultural exhibitions"
-    },
-    "festivals": {
-      "title": "Festivals",
-      "description": "Documenting cultural and entertainment festivals"
-    },
-    "national": {
-      "title": "National Events",
-      "description": "Comprehensive coverage of national and official occasions"
-    },
-    "openings": {
-      "title": "Openings",
-      "description": "Documenting special opening moments"
-    },
-    "conferences": {
-      "title": "Conferences",
-      "description": "Photography and live streaming for conferences and seminars"
-    },
-    "corporate": {
-      "title": "Corporate",
-      "description": "Photography services for corporate events"
-    },
-    "realestate": {
-      "title": "Real Estate Photography",
-      "description": "Professional photography for properties and projects"
-    },
-    "advertising": {
-      "title": "Product Advertising",
-      "description": "Innovative marketing advertisement production"
-    },
-    "location": {
-      "title": "Riyadh - Serving All Regions of Saudi Arabia",
-      "description": "Our professional team is ready to travel anywhere in the Kingdom to document your event with the highest quality standards"
-    },
-    "photography": {
-      "title": "Photography",
-      "description": "Capturing special moments with the highest quality and creativity"
-    },
-    "videography": {
-      "title": "Videography",
-      "description": "Professional video production that tells your event's story"
-    },
-    "livestream": {
-      "title": "Live Streaming",
-      "description": "High-quality live streaming for all types of events"
-    }
-  },
-  "portfolio": {
-    "title": "Our Portfolio",
-    "description": "Browse through a selection of our best work documenting various events",
-    "header": {
-      "title": "Our Distinguished Work",
-      "subtitle": "Explore our portfolio showcasing exceptional photography, videography, and live streaming across various events throughout Saudi Arabia",
-      "eventsDocumented": "Events Documented",
-      "professionalVideography": "Professional Videography",
-      "liveStreamingServices": "Live Streaming Services"
-    },
-    "filters": {
-      "title": "Filter by Category",
-      "subtitle": "Select a category to view specific types of events",
-      "searchPlaceholder": "Search projects, tags, or descriptions...",
-      "sortPlaceholder": "Sort by...",
-      "sortOptions": {
-        "newest": "Newest",
-        "oldest": "Oldest",
-        "title": "Title",
-        "dateDesc": "Latest First",
-        "dateAsc": "Oldest First",
-        "nameAsc": "Name A-Z",
-        "nameDesc": "Name Z-A"
-      },
-      "gridView": "Grid view",
-      "listView": "List view",
-      "masonryView": "Masonry view"
-    },
-    "categories": {
-      "all": "All",
-      "exhibitions": "Exhibitions",
-      "festivals": "Festivals",
-      "conferences": "Conferences",
-      "corporate": "Corporate",
-      "realestate": "Real Estate",
-      "nationalevents": "National Events"
-    },
-    "loading": {
-      "title": "Loading Portfolio",
-      "subtitle": "Please wait while we prepare our best work for you",
-      "description": "Preparing our stunning collection..."
-    },
-    "featured": "Featured",
-    "noProjectsFound": "No projects found",
-    "adjustFilters": "Try adjusting your search or filter criteria",
-    "modal": {
-      "projectDetails": "Project Details",
-      "eventDate": "Event Date",
-      "location": "Location",
-      "attendees": "Attendees",
-      "servicesProvided": "Services Provided",
-      "videoPreview": "Video Preview",
-      "clickToPlay": "Click to play",
-      "details": "Event Details",
-      "date": "Date", 
-      "client": "Client",
-      "services": "Services Provided",
-      "description": "Project Description",
-      "gallery": "Project Gallery",
-      "closeAlt": "Close modal"
-    },
-    "items": {
-      "bookFair": {
-        "title": "Riyadh International Book Fair",
-        "location": "Riyadh International Convention Center",
-        "date": "October 2024",
-        "client": "Literature, Publishing & Translation Commission",
-        "services": ["Photography", "Videography", "Live Streaming"],
-        "description": "Comprehensive documentation of the largest book fair in the region, featuring author sessions, cultural events, and visitor interactions."
-      },
-      "culturalFestival": {
-        "title": "Janadriyah Cultural Festival",
-        "location": "Janadriyah Heritage Village",
-        "date": "February 2024", 
-        "client": "Ministry of Culture",
-        "services": ["Photography", "Videography"],
-        "description": "Traditional Saudi cultural celebration showcasing heritage, crafts, and performances representing different regions of the Kingdom."
-      },
-      "fintechConference": {
-        "title": "Fintech Conference",
-        "location": "King Abdulaziz Conference Center",
-        "date": "September 2024",
-        "client": "Saudi Central Bank",
-        "services": ["Photography", "Live Streaming"],
-        "description": "Professional coverage of innovative financial technology discussions and networking sessions with industry leaders."
-      },
-      "aramcoOpening": {
-        "title": "Aramco Opening Ceremony",
-        "location": "Aramco Headquarters",
-        "date": "November 2024",
-        "client": "Saudi Aramco",
-        "services": ["Photography", "Videography", "Live Streaming"],
-        "description": "Exclusive documentation of corporate milestone celebration featuring executive presentations and ceremonial moments."
-      },
-      "neomProject": {
-        "title": "NEOM Residential Project",
-        "location": "NEOM City",
-        "date": "August 2024",
-        "client": "NEOM Development",
-        "services": ["Photography", "Videography"],
-        "description": "Architectural and landscape photography showcasing futuristic residential development and construction progress."
-      },
-      "shoppingFestival": {
-        "title": "Riyadh Shopping Festival",
-        "location": "Various Malls in Riyadh",
-        "date": "December 2024",
-        "client": "Riyadh Season",
-        "services": ["Photography", "Videography"],
-        "description": "Vibrant festival coverage capturing shopping experiences, entertainment shows, and family activities across multiple venues."
-      }
-    }
-  },
-  "faq": {
-    "header": {
-      "title": "Frequently Asked Questions",
-      "subtitle": "Find answers to common questions about our photography, videography, and live streaming services across Saudi Arabia.",
-      "backButton": "Back to Home",
-      "badges": {
-        "quickAnswers": "Quick Answers",
-        "expertSupport": "Expert Support", 
-        "assistance": "24/7 Assistance"
-      }
-    },
-    "categories": {
-      "title": "Browse by Category",
-      "subtitle": "Choose a category to find specific answers to your questions",
-      "all": {
-        "title": "All Questions",
-        "description": "View everything"
-      },
-      "general": {
-        "title": "General",
-        "description": "Basic information"
-      },
-      "services": {
-        "title": "Services",
-        "description": "Our offerings"
-      },
-      "pricing": {
-        "title": "Pricing",
-        "description": "Costs and packages"
-      },
-      "booking": {
-        "title": "Booking",
-        "description": "Reservations"
-      },
-      "technical": {
-        "title": "Technical",
-        "description": "Equipment and specs"
-      }
-    },
-    "search": {
-      "placeholder": "Search questions and answers...",
-      "results": "Found {{count}} results for \"{{term}}\"",
-      "noResults": {
-        "title": "No questions found",
-        "description": "Try adjusting your search or category filter"
-      }
-    },
-    "list": {
-      "title": "Frequently Asked Questions",
-      "searchTitle": "Search Results ({{count}})",
-      "searchSubtitle": "Found {{count}} questions matching \"{{term}}\"",
-      "subtitle": "Click on any question below to see the detailed answer",
-      "expandAll": "Expand All",
-      "collapseAll": "Collapse All",
-      "bulkActions": "Want to expand all questions for easier reading?",
-      "questions": {
-        "general": [
-          {
-            "question": "What services does EventLive provide?",
-            "answer": "EventLive specializes in professional event documentation through photography, videography, and live streaming services. We capture corporate events, festivals, conferences, exhibitions, and cultural celebrations across Saudi Arabia."
-          },
-          {
-            "question": "How far in advance should I book your services?",
-            "answer": "We recommend booking at least 2-4 weeks in advance for optimal planning and preparation. However, we can accommodate last-minute requests based on availability."
-          },
-          {
-            "question": "Do you provide coverage across all regions of Saudi Arabia?",
-            "answer": "Yes, we provide comprehensive coverage throughout Saudi Arabia, including Riyadh, Jeddah, Dammam, and all other major cities and regions."
-          },
-          {
-            "question": "What makes EventLive different from other event documentation companies?",
-            "answer": "Our team combines technical expertise with cultural understanding, ensuring authentic documentation that respects local traditions while meeting international quality standards."
-          }
-        ],
-        "services": [
-          {
-            "question": "What photography packages do you offer?",
-            "answer": "We offer flexible photography packages including basic event coverage, premium documentation with multiple photographers, and comprehensive packages with photo editing and digital delivery."
-          },
-          {
-            "question": "Do you provide live streaming services?",
-            "answer": "Yes, we provide professional live streaming services with multi-camera setups, real-time broadcasting, and high-quality audio-visual production for events of all sizes."
-          },
-          {
-            "question": "Can you handle both indoor and outdoor events?",
-            "answer": "Absolutely! Our team is equipped with professional gear suitable for both indoor and outdoor environments, ensuring optimal quality regardless of venue conditions."
-          },
-          {
-            "question": "Do you offer video editing and post-production services?",
-            "answer": "Yes, we provide comprehensive post-production services including video editing, color correction, audio enhancement, and custom graphics to deliver polished final products."
-          },
-          {
-            "question": "Can you provide same-day highlights or quick turnaround content?",
-            "answer": "Yes, we offer same-day highlight reels and quick turnaround services for social media content and immediate promotional needs."
-          }
-        ],
-        "technical": [
-          {
-            "question": "What equipment do you use for filming and photography?",
-            "answer": "We use professional-grade cameras, lighting equipment, and audio systems from leading brands including Canon, Sony, and specialized broadcasting equipment to ensure the highest quality output."
-          },
-          {
-            "question": "How do you ensure backup and data security?",
-            "answer": "We implement multiple backup systems, secure cloud storage, and redundant data protection protocols to safeguard your valuable content throughout the entire production process."
-          },
-          {
-            "question": "What formats do you deliver the final content in?",
-            "answer": "We deliver content in multiple formats including high-resolution images (JPEG/RAW), videos (4K/HD MP4/MOV), and streaming-ready formats optimized for different platforms and uses."
-          },
-          {
-            "question": "Do you provide live streaming to multiple platforms simultaneously?",
-            "answer": "Yes, we can simultaneously broadcast to multiple platforms including YouTube, Facebook Live, corporate intranets, and custom streaming solutions."
-          }
-        ],
-        "pricing": [
-          {
-            "question": "How is your pricing structured?",
-            "answer": "Our pricing is customized based on event duration, number of photographers/videographers, equipment requirements, location, and deliverables. Contact us for a detailed, transparent quote."
-          },
-          {
-            "question": "Do you offer package deals for multiple events?",
-            "answer": "Yes, we provide attractive package deals and volume discounts for clients booking multiple events, annual contracts, or long-term partnerships."
-          },
-          {
-            "question": "What payment methods do you accept?",
-            "answer": "We accept various payment methods including bank transfers, credit cards, corporate invoicing, and can accommodate specific billing requirements for large organizations."
-          },
-          {
-            "question": "Are there any additional costs I should be aware of?",
-            "answer": "All costs are transparently outlined in our quotes. Additional services like rush delivery, extended coverage hours, or special equipment requests may incur additional fees, which are always discussed upfront."
-          }
-        ]
-      }
-    },
-    "contact": {
-      "title": "Still have questions?",
-      "subtitle": "Can't find what you're looking for? Our team is here to help with personalized assistance.",
-      "methods": {
-        "call": {
-          "title": "Call Us",
-          "description": "Speak directly with our team"
-        },
-        "email": {
-          "title": "Email Us", 
-          "description": "Get detailed responses"
-        },
-        "chat": {
-          "title": "Live Chat",
-          "description": "Instant support available"
-        }
-      },
-      "cta": "Get a Custom Quote"
-    }
-  },
-  "process": {
-    "title": "How We Work",
-    "description": "A simple and organized process to ensure the best results",
-    "steps": {
-      "consultation": {
-        "title": "Communication & Consultation",
-        "description": "We communicate with you to understand your needs and event requirements in detail"
-      },
-      "planning": {
-        "title": "Planning & Preparation",
-        "description": "We create a comprehensive photography plan and prepare the appropriate equipment for your event"
-      },
-      "execution": {
-        "title": "Execution & Delivery",
-        "description": "We execute the photography with the highest quality and deliver the results on time"
-      }
-    },
-    "cta": "Start Your Project With Us"
-  },
-  "videoHighlights": {
-    "title": "Our Video Highlights",
-    "description": "Watch selected clips from our best visual productions for various events",
-    "videos": {
-      "riyadhSeason": {
-        "title": "Riyadh Season Festival"
-      },
-      "futureInvestment": {
-        "title": "Future Investment Initiative Conference"
-      },
-      "bookFair": {
-        "title": "International Book Fair"
-      },
-      "qiddiyaOpening": {
-        "title": "Qiddiya Project Opening Ceremony"
-      }
-    }
-  },
-  "testimonials": {
-    "title": "Client Testimonials",
-    "description": "We take pride in our clients' trust and appreciation for the quality of our services",
-    "clients": {
-      "title": "Our Distinguished Clients",
-      "ahmed": {
-        "name": "Ahmed Al-Mohammed",
-        "position": "Events Manager at Aramco",
-        "content": "EventLive team provided exceptional service in documenting our annual conference. The quality and professionalism were at the highest level."
-      },
-      "fatima": {
-        "name": "Fatima Al-Otaibi",
-        "position": "Events Coordinator at Ministry of Culture",
-        "content": "We worked with EventLive on several cultural occasions, and the results always exceeded expectations. A professional and creative team."
-      },
-      "khalid": {
-        "name": "Khalid Al-Rashid",
-        "position": "Marketing Manager - Al-Rashid Group",
-        "content": "The creativity and precision in execution made us choose EventLive as a permanent partner for documenting our corporate events."
-      },
-      "nora": {
-        "name": "Nora Al-Saad",
-        "position": "Exhibitions Manager - Riyadh International Center",
-        "content": "Excellent service and professional team. They managed to document our exhibition in a creative and attractive way."
-      }
-    },
-    "location": {
-      "title": "Riyadh - Serving All Regions of Saudi Arabia",
-      "description": "Our professional team is ready to travel anywhere in the Kingdom to document your event"
-    }
-  },
-  "contact": {
-    "title": "Contact Us",
-    "description": "Get a custom quote for your event or contact us to discuss your needs",
-    "info": {
-      "title": "Contact Information",
-      "description": "We are here to help you document your event in the best possible way. Contact us through any of the following methods:",
-      "phone": {
-        "label": "Phone Number"
-      },
-      "email": {
-        "label": "Email"
-      },
-      "location": {
-        "label": "Location",
-        "address": "Riyadh, Saudi Arabia",
-        "coverage": "We serve all regions of the Kingdom"
-      },
-      "hours": {
-        "title": "Working Hours",
-        "weekdays": "Sunday - Thursday",
-        "weekdaysTime": "9:00 AM - 6:00 PM",
-        "weekend": "Friday - Saturday",
-        "weekendTime": "Based on event nature"
-      }
-    },
-    "form": {
-      "title": "Get a Quote",
-      "name": {
-        "label": "Name",
-        "placeholder": "Enter your full name"
-      },
-      "email": {
-        "label": "Email",
-        "placeholder": "example@email.com"
-      },
-      "phone": {
-        "label": "Phone Number",
-        "placeholder": "05xxxxxxxx"
-      },
-      "eventType": {
-        "label": "Event Type",
-        "placeholder": "Select event type"
-      },
-      "eventDate": {
-        "label": "Event Date"
-      },
-      "details": {
-        "label": "Event Details",
-        "placeholder": "Write your event details, location, number of participants, and required services..."
-      },
-      "file": {
-        "label": "Upload File (Optional)",
-        "placeholder": "Drag file here or click to select",
-        "note": "Supported files: PDF, DOC, DOCX, JPG, PNG (Max 10MB)"
-      },
-      "eventTypes": {
-        "exhibition": "Exhibition",
-        "festival": "Festival",
-        "conference": "Conference",
-        "corporate": "Corporate Event",
-        "opening": "Opening Ceremony",
-        "national": "National Event",
-        "realestate": "Real Estate Photography",
-        "product": "Product Advertisement",
-        "other": "Other"
-      },
-      "submit": "Send Request",
-      "submitting": "Sending...",
-      "successMessage": "Your request has been sent successfully! We will contact you soon."
-    }
-  },
-  "footer": {
-    "description": "We document your moment and deliver it in sound and vision. We provide photography, videography, and live streaming services for various events throughout Saudi Arabia.",
-    "location": "Riyadh, Saudi Arabia",
-    "sections": {
-      "services": "Our Services",
-      "company": "Company"
-    },
-    "links": {
-      "services": {
-        "exhibitions": "Exhibitions",
-        "festivals": "Festivals",
-        "conferences": "Conferences",
-        "corporate": "Corporate"
-      },
-      "company": {
-        "about": "About Us",
-        "portfolio": "Our Work",
-        "process": "How We Work",
-        "contact": "Contact Us"
-      },
-      "legal": {
-        "privacy": "Privacy Policy",
-        "terms": "Terms of Use",
-        "refund": "Refund Policy"
-      }
-    },
-    "social": {
-      "followUs": "Follow Us:"
-    },
-    "newsletter": {
-      "title": "Subscribe to our newsletter:",
-      "placeholder": "Your email",
-      "subscribe": "Subscribe"
-    },
-    "copyright": "All rights reserved."
-  }
+	"nav": {
+		"home": "Home",
+		"faq": "FAQ",
+		"services": "Services",
+		"portfolio": "Portfolio",
+		"process": "Process",
+		"contact": "Contact"
+	},
+	"hero": {
+		"backgroundAlt": "Professional photography and lighting equipment setup",
+		"title": {
+			"line1": "We Document Your Moment",
+			"line2": "And Deliver It in Sound and Vision"
+		},
+		"subtitle": "Professional photography, videography, and live streaming for festivals, conferences, national events, and more.",
+		"cta": {
+			"quote": "Request Quote",
+			"portfolio": "View Portfolio"
+		},
+		"stats": {
+			"events": "Events Documented",
+			"experience": "Years Experience",
+			"satisfaction": "Client Satisfaction"
+		}
+	},
+	"services": {
+		"title": "Our Distinguished Services",
+		"subtitle": "We offer a comprehensive range of photography and visual production services for all types of events",
+		"exhibitions": {
+			"title": "Exhibitions",
+			"description": "We highlight your presence in exhibitions with professional coverage that includes booths, visitors, and accompanying events. We use professional cameras and drones to capture every angle in a way that suits your brand."
+		},
+		"festivals": {
+			"title": "Festivals",
+			"description": "We capture the atmosphere of festivals in full detail, from moments of audience interaction to entertainment shows, producing high-quality videos ready for social media publishing."
+		},
+		"national": {
+			"title": "National Events",
+			"description": "We embrace the spirit of the occasion and convey pride and belonging through an artistic lens, documenting official segments, audiences, and decorations in a way worthy of the nation."
+		},
+		"openings": {
+			"title": "Openings",
+			"description": "We transform opening moments into a visual story, documenting guest arrivals, ribbon-cutting, and accompanying activities, producing an eye-catching highlight video."
+		},
+		"conferences": {
+			"title": "Conferences",
+			"description": "Coverage of conferences and professional exhibitions. We capture every moment of the conference in high resolution, from official speeches to interactive discussion panels, with live streaming capabilities."
+		},
+		"corporate": {
+			"title": "Corporate Events",
+			"description": "We provide professional coverage for corporate events, conferences, and meetings, highlighting corporate identity and offering live streaming when required."
+		},
+		"employee_outings": {
+			"title": "Employee Outings",
+			"description": "We capture the best moments of teams outside the office, from candid shots to group photos, highlighting the human side and corporate culture."
+		},
+		"realestate": {
+			"title": "Real Estate",
+			"description": "We showcase property features in high detail inside and out, using ground and aerial photography, with professional editing to create an appealing presentation for potential buyers."
+		},
+		"advertising": {
+			"title": "Product Advertising",
+			"description": "We create creative visual content that showcases each product in its best light, with distinctive styling, professional direction, and lighting that meets top advertising standards."
+		},
+		"location": {
+			"title": "Riyadh - Serving All Regions of Saudi Arabia",
+			"description": "Our professional team is ready to travel anywhere in the Kingdom to document your event with the highest quality standards."
+		},
+		"photography": {
+			"title": "Photography",
+			"description": "Capturing special moments with the highest quality and creativity."
+		},
+		"videography": {
+			"title": "Videography",
+			"description": "Professional video production that tells your event's story."
+		},
+		"livestream": {
+			"title": "Live Streaming",
+			"description": "High-quality live streaming for all types of events."
+		}
+	},
+	"portfolio": {
+		"title": "Our Portfolio",
+		"description": "Browse through a selection of our best work documenting various events",
+		"header": {
+			"title": "Our Distinguished Work",
+			"subtitle": "Explore our portfolio showcasing exceptional photography, videography, and live streaming across various events throughout Saudi Arabia",
+			"eventsDocumented": "Events Documented",
+			"professionalVideography": "Professional Videography",
+			"liveStreamingServices": "Live Streaming Services"
+		},
+		"filters": {
+			"title": "Filter by Category",
+			"subtitle": "Select a category to view specific types of events",
+			"searchPlaceholder": "Search projects, tags, or descriptions...",
+			"sortPlaceholder": "Sort by...",
+			"sortOptions": {
+				"newest": "Newest",
+				"oldest": "Oldest",
+				"title": "Title",
+				"dateDesc": "Latest First",
+				"dateAsc": "Oldest First",
+				"nameAsc": "Name A-Z",
+				"nameDesc": "Name Z-A"
+			},
+			"gridView": "Grid view",
+			"listView": "List view",
+			"masonryView": "Masonry view"
+		},
+		"categories": {
+			"all": "All",
+			"exhibitions": "Exhibitions",
+			"festivals": "Festivals",
+			"conferences": "Conferences",
+			"corporate": "Corporate",
+			"realestate": "Real Estate",
+			"nationalevents": "National Events"
+		},
+		"loading": {
+			"title": "Loading Portfolio",
+			"subtitle": "Please wait while we prepare our best work for you",
+			"description": "Preparing our stunning collection..."
+		},
+		"featured": "Featured",
+		"noProjectsFound": "No projects found",
+		"adjustFilters": "Try adjusting your search or filter criteria",
+		"modal": {
+			"projectDetails": "Project Details",
+			"eventDate": "Event Date",
+			"location": "Location",
+			"attendees": "Attendees",
+			"servicesProvided": "Services Provided",
+			"videoPreview": "Video Preview",
+			"clickToPlay": "Click to play",
+			"details": "Event Details",
+			"date": "Date",
+			"client": "Client",
+			"services": "Services Provided",
+			"description": "Project Description",
+			"gallery": "Project Gallery",
+			"closeAlt": "Close modal"
+		},
+		"items": {
+			"bookFair": {
+				"title": "Riyadh International Book Fair",
+				"location": "Riyadh International Convention Center",
+				"date": "October 2024",
+				"client": "Literature, Publishing & Translation Commission",
+				"services": ["Photography", "Videography", "Live Streaming"],
+				"description": "Comprehensive documentation of the largest book fair in the region, featuring author sessions, cultural events, and visitor interactions."
+			},
+			"culturalFestival": {
+				"title": "Janadriyah Cultural Festival",
+				"location": "Janadriyah Heritage Village",
+				"date": "February 2024",
+				"client": "Ministry of Culture",
+				"services": ["Photography", "Videography"],
+				"description": "Traditional Saudi cultural celebration showcasing heritage, crafts, and performances representing different regions of the Kingdom."
+			},
+			"fintechConference": {
+				"title": "Fintech Conference",
+				"location": "King Abdulaziz Conference Center",
+				"date": "September 2024",
+				"client": "Saudi Central Bank",
+				"services": ["Photography", "Live Streaming"],
+				"description": "Professional coverage of innovative financial technology discussions and networking sessions with industry leaders."
+			},
+			"aramcoOpening": {
+				"title": "Aramco Opening Ceremony",
+				"location": "Aramco Headquarters",
+				"date": "November 2024",
+				"client": "Saudi Aramco",
+				"services": ["Photography", "Videography", "Live Streaming"],
+				"description": "Exclusive documentation of corporate milestone celebration featuring executive presentations and ceremonial moments."
+			},
+			"neomProject": {
+				"title": "NEOM Residential Project",
+				"location": "NEOM City",
+				"date": "August 2024",
+				"client": "NEOM Development",
+				"services": ["Photography", "Videography"],
+				"description": "Architectural and landscape photography showcasing futuristic residential development and construction progress."
+			},
+			"shoppingFestival": {
+				"title": "Riyadh Shopping Festival",
+				"location": "Various Malls in Riyadh",
+				"date": "December 2024",
+				"client": "Riyadh Season",
+				"services": ["Photography", "Videography"],
+				"description": "Vibrant festival coverage capturing shopping experiences, entertainment shows, and family activities across multiple venues."
+			}
+		}
+	},
+	"faq": {
+		"header": {
+			"title": "Frequently Asked Questions",
+			"subtitle": "Find answers to common questions about our photography, videography, and live streaming services across Saudi Arabia.",
+			"backButton": "Back to Home",
+			"badges": {
+				"quickAnswers": "Quick Answers",
+				"expertSupport": "Expert Support",
+				"assistance": "24/7 Assistance"
+			}
+		},
+		"categories": {
+			"title": "Browse by Category",
+			"subtitle": "Choose a category to find specific answers to your questions",
+			"all": {
+				"title": "All Questions",
+				"description": "View everything"
+			},
+			"general": {
+				"title": "General",
+				"description": "Basic information"
+			},
+			"services": {
+				"title": "Services",
+				"description": "Our offerings"
+			},
+			"pricing": {
+				"title": "Pricing",
+				"description": "Costs and packages"
+			},
+			"booking": {
+				"title": "Booking",
+				"description": "Reservations"
+			},
+			"technical": {
+				"title": "Technical",
+				"description": "Equipment and specs"
+			}
+		},
+		"search": {
+			"placeholder": "Search questions and answers...",
+			"results": "Found {{count}} results for \"{{term}}\"",
+			"noResults": {
+				"title": "No questions found",
+				"description": "Try adjusting your search or category filter"
+			}
+		},
+		"list": {
+			"title": "Frequently Asked Questions",
+			"searchTitle": "Search Results ({{count}})",
+			"searchSubtitle": "Found {{count}} questions matching \"{{term}}\"",
+			"subtitle": "Click on any question below to see the detailed answer",
+			"expandAll": "Expand All",
+			"collapseAll": "Collapse All",
+			"bulkActions": "Want to expand all questions for easier reading?",
+			"questions": {
+				"general": [
+					{
+						"question": "What services does EventLive provide?",
+						"answer": "EventLive specializes in professional event documentation through photography, videography, and live streaming services. We capture corporate events, festivals, conferences, exhibitions, and cultural celebrations across Saudi Arabia."
+					},
+					{
+						"question": "How far in advance should I book your services?",
+						"answer": "We recommend booking at least 2-4 weeks in advance for optimal planning and preparation. However, we can accommodate last-minute requests based on availability."
+					},
+					{
+						"question": "Do you provide coverage across all regions of Saudi Arabia?",
+						"answer": "Yes, we provide comprehensive coverage throughout Saudi Arabia, including Riyadh, Jeddah, Dammam, and all other major cities and regions."
+					},
+					{
+						"question": "What makes EventLive different from other event documentation companies?",
+						"answer": "Our team combines technical expertise with cultural understanding, ensuring authentic documentation that respects local traditions while meeting international quality standards."
+					}
+				],
+				"services": [
+					{
+						"question": "What photography packages do you offer?",
+						"answer": "We offer flexible photography packages including basic event coverage, premium documentation with multiple photographers, and comprehensive packages with photo editing and digital delivery."
+					},
+					{
+						"question": "Do you provide live streaming services?",
+						"answer": "Yes, we provide professional live streaming services with multi-camera setups, real-time broadcasting, and high-quality audio-visual production for events of all sizes."
+					},
+					{
+						"question": "Can you handle both indoor and outdoor events?",
+						"answer": "Absolutely! Our team is equipped with professional gear suitable for both indoor and outdoor environments, ensuring optimal quality regardless of venue conditions."
+					},
+					{
+						"question": "Do you offer video editing and post-production services?",
+						"answer": "Yes, we provide comprehensive post-production services including video editing, color correction, audio enhancement, and custom graphics to deliver polished final products."
+					},
+					{
+						"question": "Can you provide same-day highlights or quick turnaround content?",
+						"answer": "Yes, we offer same-day highlight reels and quick turnaround services for social media content and immediate promotional needs."
+					}
+				],
+				"technical": [
+					{
+						"question": "What equipment do you use for filming and photography?",
+						"answer": "We use professional-grade cameras, lighting equipment, and audio systems from leading brands including Canon, Sony, and specialized broadcasting equipment to ensure the highest quality output."
+					},
+					{
+						"question": "How do you ensure backup and data security?",
+						"answer": "We implement multiple backup systems, secure cloud storage, and redundant data protection protocols to safeguard your valuable content throughout the entire production process."
+					},
+					{
+						"question": "What formats do you deliver the final content in?",
+						"answer": "We deliver content in multiple formats including high-resolution images (JPEG/RAW), videos (4K/HD MP4/MOV), and streaming-ready formats optimized for different platforms and uses."
+					},
+					{
+						"question": "Do you provide live streaming to multiple platforms simultaneously?",
+						"answer": "Yes, we can simultaneously broadcast to multiple platforms including YouTube, Facebook Live, corporate intranets, and custom streaming solutions."
+					}
+				],
+				"pricing": [
+					{
+						"question": "How is your pricing structured?",
+						"answer": "Our pricing is customized based on event duration, number of photographers/videographers, equipment requirements, location, and deliverables. Contact us for a detailed, transparent quote."
+					},
+					{
+						"question": "Do you offer package deals for multiple events?",
+						"answer": "Yes, we provide attractive package deals and volume discounts for clients booking multiple events, annual contracts, or long-term partnerships."
+					},
+					{
+						"question": "What payment methods do you accept?",
+						"answer": "We accept various payment methods including bank transfers, credit cards, corporate invoicing, and can accommodate specific billing requirements for large organizations."
+					},
+					{
+						"question": "Are there any additional costs I should be aware of?",
+						"answer": "All costs are transparently outlined in our quotes. Additional services like rush delivery, extended coverage hours, or special equipment requests may incur additional fees, which are always discussed upfront."
+					}
+				]
+			}
+		},
+		"contact": {
+			"title": "Still have questions?",
+			"subtitle": "Can't find what you're looking for? Our team is here to help with personalized assistance.",
+			"methods": {
+				"call": {
+					"title": "Call Us",
+					"description": "Speak directly with our team"
+				},
+				"email": {
+					"title": "Email Us",
+					"description": "Get detailed responses"
+				},
+				"chat": {
+					"title": "Live Chat",
+					"description": "Instant support available"
+				}
+			},
+			"cta": "Get a Custom Quote"
+		}
+	},
+	"process": {
+		"title": "How We Work",
+		"description": "A simple and organized process to ensure the best results",
+		"steps": {
+			"consultation": {
+				"title": "Communication & Consultation",
+				"description": "We communicate with you to understand your needs and event requirements in detail"
+			},
+			"planning": {
+				"title": "Planning & Preparation",
+				"description": "We create a comprehensive photography plan and prepare the appropriate equipment for your event"
+			},
+			"execution": {
+				"title": "Execution & Delivery",
+				"description": "We execute the photography with the highest quality and deliver the results on time"
+			}
+		},
+		"cta": "Start Your Project With Us"
+	},
+	"videoHighlights": {
+		"title": "Our Video Highlights",
+		"description": "Watch selected clips from our best visual productions for various events",
+		"videos": {
+			"riyadhSeason": {
+				"title": "Riyadh Season Festival"
+			},
+			"futureInvestment": {
+				"title": "Future Investment Initiative Conference"
+			},
+			"bookFair": {
+				"title": "International Book Fair"
+			},
+			"qiddiyaOpening": {
+				"title": "Qiddiya Project Opening Ceremony"
+			}
+		}
+	},
+	"testimonials": {
+		"title": "Client Testimonials",
+		"description": "We take pride in our clients' trust and appreciation for the quality of our services",
+		"clients": {
+			"title": "Our Distinguished Clients",
+			"ahmed": {
+				"name": "Ahmed Al-Mohammed",
+				"position": "Events Manager at Aramco",
+				"content": "EventLive team provided exceptional service in documenting our annual conference. The quality and professionalism were at the highest level."
+			},
+			"fatima": {
+				"name": "Fatima Al-Otaibi",
+				"position": "Events Coordinator at Ministry of Culture",
+				"content": "We worked with EventLive on several cultural occasions, and the results always exceeded expectations. A professional and creative team."
+			},
+			"khalid": {
+				"name": "Khalid Al-Rashid",
+				"position": "Marketing Manager - Al-Rashid Group",
+				"content": "The creativity and precision in execution made us choose EventLive as a permanent partner for documenting our corporate events."
+			},
+			"nora": {
+				"name": "Nora Al-Saad",
+				"position": "Exhibitions Manager - Riyadh International Center",
+				"content": "Excellent service and professional team. They managed to document our exhibition in a creative and attractive way."
+			}
+		},
+		"location": {
+			"title": "Riyadh - Serving All Regions of Saudi Arabia",
+			"description": "Our professional team is ready to travel anywhere in the Kingdom to document your event"
+		}
+	},
+	"contact": {
+		"title": "Contact Us",
+		"description": "Get a custom quote for your event or contact us to discuss your needs",
+		"info": {
+			"title": "Contact Information",
+			"description": "We are here to help you document your event in the best possible way. Contact us through any of the following methods:",
+			"phone": {
+				"label": "Phone Number"
+			},
+			"email": {
+				"label": "Email"
+			},
+			"location": {
+				"label": "Location",
+				"address": "Riyadh, Saudi Arabia",
+				"coverage": "We serve all regions of the Kingdom"
+			},
+			"hours": {
+				"title": "Working Hours",
+				"weekdays": "Sunday - Thursday",
+				"weekdaysTime": "9:00 AM - 6:00 PM",
+				"weekend": "Friday - Saturday",
+				"weekendTime": "Based on event nature"
+			}
+		},
+		"form": {
+			"title": "Get a Quote",
+			"name": {
+				"label": "Name",
+				"placeholder": "Enter your full name"
+			},
+			"email": {
+				"label": "Email",
+				"placeholder": "example@email.com"
+			},
+			"phone": {
+				"label": "Phone Number",
+				"placeholder": "05xxxxxxxx"
+			},
+			"eventType": {
+				"label": "Event Type",
+				"placeholder": "Select event type"
+			},
+			"eventDate": {
+				"label": "Event Date"
+			},
+			"details": {
+				"label": "Event Details",
+				"placeholder": "Write your event details, location, number of participants, and required services..."
+			},
+			"file": {
+				"label": "Upload File (Optional)",
+				"placeholder": "Drag file here or click to select",
+				"note": "Supported files: PDF, DOC, DOCX, JPG, PNG (Max 10MB)"
+			},
+			"eventTypes": {
+				"exhibition": "Exhibition",
+				"festival": "Festival",
+				"conference": "Conference",
+				"corporate": "Corporate Event",
+				"opening": "Opening Ceremony",
+				"national": "National Event",
+				"realestate": "Real Estate Photography",
+				"product": "Product Advertisement",
+				"other": "Other"
+			},
+			"submit": "Send Request",
+			"submitting": "Sending...",
+			"successMessage": "Your request has been sent successfully! We will contact you soon."
+		}
+	},
+	"footer": {
+		"description": "We document your moment and deliver it in sound and vision. We provide photography, videography, and live streaming services for various events throughout Saudi Arabia.",
+		"location": "Riyadh, Saudi Arabia",
+		"sections": {
+			"services": "Our Services",
+			"company": "Company"
+		},
+		"links": {
+			"services": {
+				"exhibitions": "Exhibitions",
+				"festivals": "Festivals",
+				"conferences": "Conferences",
+				"corporate": "Corporate"
+			},
+			"company": {
+				"about": "About Us",
+				"portfolio": "Our Work",
+				"process": "How We Work",
+				"contact": "Contact Us"
+			},
+			"legal": {
+				"privacy": "Privacy Policy",
+				"terms": "Terms of Use",
+				"refund": "Refund Policy"
+			}
+		},
+		"social": {
+			"followUs": "Follow Us:"
+		},
+		"newsletter": {
+			"title": "Subscribe to our newsletter:",
+			"placeholder": "Your email",
+			"subscribe": "Subscribe"
+		},
+		"copyright": "All rights reserved."
+	}
 }

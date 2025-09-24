@@ -1,12 +1,6 @@
 @import "tailwindcss";
 
-/* ================================
-   THEME VARIABLES
-   ================================ */
 @theme {
-  /* Fonts */
-  --font-sans: "Tajawal", "Cairo", "Noto Kufi Arabic", system-ui, sans-serif;
-  --font-arabic: "Tajawal", "Cairo", "Noto Kufi Arabic", system-ui, sans-serif;
 
   /* Colors */
   --color-border: hsl(var(--border));
@@ -62,9 +56,6 @@
   }
 }
 
-/* ================================
-   BASE STYLES
-   ================================ */
 @layer base {
   :root {
     --font-sans: var(--font-sans);
@@ -176,9 +167,6 @@
   }
 }
 
-/* ================================
-   COMPONENTS
-   ================================ */
 @layer components {
   .btn-primary {
     @apply bg-action hover:bg-action/90 text-white px-8 py-3 rounded-lg font-medium transition-all duration-300 transform hover:scale-105;
@@ -191,5 +179,16 @@
   }
   .container-custom {
     @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hidden::-webkit-scrollbar {
+    display: none;
+  }
+
+  .scrollbar-hidden {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
   }
 }

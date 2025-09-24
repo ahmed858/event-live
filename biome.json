@@ -10,13 +10,13 @@
 	},
 	"formatter": {
 		"enabled": true,
-		"indentStyle": "tab"
+		"indentStyle": "tab",
+		"includes": ["**/*.json", "**/*.tsx"]
 	},
 	"linter": {
 		"enabled": true,
 		"rules": {
-			"recommended": true,
-			"react/noStaticElementId": "off"
+			"recommended": true
 		}
 	},
 	"javascript": {

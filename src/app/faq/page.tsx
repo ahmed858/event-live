@@ -2,7 +2,6 @@
 
 import { useState, useMemo } from "react";
 import { useTranslation } from '@/hooks/useTranslation';
-import { FAQItem } from "./types";
 import { faqCategories } from "./data";
 import {
   FAQHeader,

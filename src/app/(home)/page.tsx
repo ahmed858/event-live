@@ -1,25 +1,21 @@
 import {
-  Contact,
-  Footer,
-  Hero,
-  Navbar,
-  Portfolio,
-  Process,
-  Services,
-  Testimonials,
-  VideoHighlights,
+	Contact,
+	Hero,
+	Process,
+	Testimonials,
+	VideoHighlights,
 } from "./components";
+import { ServicesNew } from "./components/ServicesNew";
 
 export default function Home() {
-  return (
-    <>
-      <Hero />
-      <Services />
-      {/* <Portfolio /> */}
-      <Process />
-      <VideoHighlights />
-      <Testimonials />
-      <Contact />
-    </>
-  );
+	return (
+		<>
+			<Hero />
+			<ServicesNew />
+			<Process />
+			<VideoHighlights />
+			<Testimonials />
+			<Contact />
+		</>
+	);
 }

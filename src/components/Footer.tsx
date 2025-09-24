@@ -170,7 +170,7 @@ const Footer = () => {
             </div>
 
             {/* Newsletter Signup */}
-            <div className="flex flex-wrap items-center gap-x-4 space-x-reverse">
+            <div className="flex flex-wrap items-center gap-x-4">
               <span className="text-gray-300 whitespace-nowrap">
                 {t("footer.newsletter.title")}
               </span>
