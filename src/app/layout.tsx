@@ -4,6 +4,7 @@ import localFont from "next/font/local";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import Providers from "@/providers";
+import WhatsIcon from "@/components/ui/whatsicon";
 
 const beingFont = localFont({
 	src: [
@@ -88,6 +89,7 @@ export default function RootLayout({
 					<Navbar />
 					{children}
 					<Footer />
+					<WhatsIcon/>
 				</Providers>
 			</body>
 		</html>

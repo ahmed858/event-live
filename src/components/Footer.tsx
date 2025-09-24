@@ -42,6 +42,11 @@ const Footer = () => {
     { icon: Linkedin, href: "#", name: "LinkedIn" },
   ];
 
+  // whats app link
+  const phoneNumber = "+201027965776"; // your number in international format
+  const message = "Hello, I want to know more!";
+  const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+  //------
   return (
     <footer className="bg-primary text-white">
       {/* Main Footer Content */}
@@ -66,8 +71,9 @@ const Footer = () => {
             <div className="space-y-4">
               <div className="flex items-center gap-x-3">
                 <Phone size={20} className="text-gold" />
+
                 <a
-                  href="tel:0536753679"
+                  href={whatsappUrl}
                   className="hover:text-gold transition-colors duration-300"
                 >
                   0536753679

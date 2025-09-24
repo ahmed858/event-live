@@ -8,6 +8,7 @@ import {
   RIYADH_SEASON_FESTIVAL_WITH_LIGHTS_AND_ENTERTAINME,
   SHOPPING_FESTIVAL_WITH_COLORFUL_DECORATIONS_AND_CR,
   TRADITIONAL_SAUDI_CULTURAL_FESTIVAL_WITH_PERFORMER,
+  vurltest,
 } from "@/Constants";
 import type { PortfolioItem } from "./types";
 
@@ -34,7 +35,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "exhibitions",
     type: "image",
     thumbnail: PROFESSIONAL_BOOK_FAIR_PHOTOGRAPHY_WITH_VISITORS_A,
-    fullImage: PROFESSIONAL_BOOK_FAIR_PHOTOGRAPHY_WITH_VISITORS_A,
+    src: PROFESSIONAL_BOOK_FAIR_PHOTOGRAPHY_WITH_VISITORS_A,
     description: "bookFair", // Translation key for portfolio.items.bookFair.description
     date: "bookFair", // Translation key for portfolio.items.bookFair.date
     location: "bookFair", // Translation key for portfolio.items.bookFair.location
@@ -49,7 +50,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "festivals",
     type: "video",
     thumbnail: TRADITIONAL_SAUDI_CULTURAL_FESTIVAL_WITH_PERFORMER,
-    videoUrl: "https://example.com/video1.mp4",
+    src: vurltest,
     description: "culturalFestival",
     date: "culturalFestival",
     location: "culturalFestival",
@@ -64,7 +65,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "conferences",
     type: "livestream",
     thumbnail: FUTURE_INVESTMENT_INITIATIVE_CONFERENCE_WITH_SPEAK,
-    fullImage: FUTURE_INVESTMENT_INITIATIVE_CONFERENCE_WITH_SPEAK,
+    src: FUTURE_INVESTMENT_INITIATIVE_CONFERENCE_WITH_SPEAK,
     description: "fintechConference",
     date: "fintechConference",
     location: "fintechConference",
@@ -78,7 +79,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "corporate",
     type: "video",
     thumbnail: CORPORATE_EVENT_OPENING_CEREMONY_WITH_EXECUTIVES_A,
-    videoUrl: "https://example.com/video2.mp4",
+    src: vurltest,
     description: "aramcoOpening",
     date: "aramcoOpening",
     location: "aramcoOpening",
@@ -92,7 +93,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "realestate",
     type: "image",
     thumbnail: MODERN_LUXURY_RESIDENTIAL_DEVELOPMENT_AERIAL_PHOTO,
-    fullImage: MODERN_LUXURY_RESIDENTIAL_DEVELOPMENT_AERIAL_PHOTO,
+    src: MODERN_LUXURY_RESIDENTIAL_DEVELOPMENT_AERIAL_PHOTO,
     description: "neomProject",
     date: "neomProject",
     location: "neomProject",
@@ -105,7 +106,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "festivals",
     type: "video",
     thumbnail: RIYADH_SEASON_FESTIVAL_WITH_LIGHTS_AND_ENTERTAINME,
-    videoUrl: "https://example.com/video3.mp4",
+    src: vurltest,
     description: "shoppingFestival",
     date: "shoppingFestival",
     location: "shoppingFestival",
@@ -120,7 +121,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "nationalevents",
     type: "video",
     thumbnail: QIDDIYA_PROJECT_OPENING_CEREMONY_WITH_FIREWORKS,
-    videoUrl: "https://example.com/video4.mp4",
+    src: vurltest,
     description:
       "Historic opening ceremony of Saudi Arabia's entertainment capital with spectacular fireworks and cultural performances.",
     date: "September 2024",
@@ -135,7 +136,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "festivals",
     type: "image",
     thumbnail: SHOPPING_FESTIVAL_WITH_COLORFUL_DECORATIONS_AND_CR,
-    fullImage: SHOPPING_FESTIVAL_WITH_COLORFUL_DECORATIONS_AND_CR,
+    src: SHOPPING_FESTIVAL_WITH_COLORFUL_DECORATIONS_AND_CR,
     description:
       "Vibrant photography capturing the energy and excitement of Riyadh's international shopping festival.",
     date: "June 2024",
@@ -150,7 +151,7 @@ export const portfolioItems: PortfolioItem[] = [
     category: "corporate",
     type: "image",
     thumbnail: PROFESSIONAL_EVENT_PHOTOGRAPHY_SETUP_WITH_CAMERAS,
-    fullImage: PROFESSIONAL_EVENT_PHOTOGRAPHY_SETUP_WITH_CAMERAS,
+    src: PROFESSIONAL_EVENT_PHOTOGRAPHY_SETUP_WITH_CAMERAS,
     description:
       "Behind-the-scenes documentation of our professional event photography setup and equipment.",
     date: "Ongoing",

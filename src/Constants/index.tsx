@@ -29,3 +29,6 @@ export const SHOPPING_FESTIVAL_WITH_COLORFUL_DECORATIONS_AND_CR =
   "/assets/shopping-festival-with-colorful-decorations-and-cr.jpg";
 export const TRADITIONAL_SAUDI_CULTURAL_FESTIVAL_WITH_PERFORMER =
   "/assets/traditional-saudi-cultural-festival-with-performer.jpg";
+
+export const vurltest =
+  "/assets/ramadan.mp4";

@@ -124,7 +124,7 @@ export const PortfolioModal = ({ item, onClose }: PortfolioModalProps) => {
 											poster={item.thumbnail || PLACEHOLDER_SVG}
 										>
 											<source
-												src="/assets/ramadan.mp4"
+												src={item.src}
 												type="video/mp4"
 											/>
 											{t("modal.videoNotSupported")}
@@ -132,7 +132,7 @@ export const PortfolioModal = ({ item, onClose }: PortfolioModalProps) => {
 									) : (
 										<img
 											loading="lazy"
-											src={item.fullImage || item.thumbnail || PLACEHOLDER_SVG}
+											src={item.src || item.thumbnail || PLACEHOLDER_SVG}
 											alt={item.title}
 											className="w-full h-auto rounded-xl group-hover:scale-105 transition-transform duration-500"
 										/>

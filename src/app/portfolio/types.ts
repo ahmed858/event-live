@@ -4,8 +4,8 @@ export interface PortfolioItem {
   category: string;
   type: "image" | "video" | "livestream";
   thumbnail: string;
-  fullImage?: string;
-  videoUrl?: string;
+  src: string;
+  
   description: string;
   date: string;
   location: string;
