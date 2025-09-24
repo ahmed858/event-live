@@ -40,7 +40,6 @@ export default function Hero() {
 				<div className="absolute inset-0 bg-gradient-to-br from-[#0A1D37]/90 via-[#0A1D37]/80 to-[#0A1D37]/70 z-10 w-full h-full"></div>
 				<Image
 					fill
-					fill
 					src={PROFESSIONAL_EVENT_PHOTOGRAPHY_SETUP_WITH_CAMERAS}
 					alt={t("hero.backgroundAlt")}
 					className="w-full h-full object-cover"

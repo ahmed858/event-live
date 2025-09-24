@@ -9,7 +9,7 @@ import {
   SHOPPING_FESTIVAL_WITH_COLORFUL_DECORATIONS_AND_CR,
   TRADITIONAL_SAUDI_CULTURAL_FESTIVAL_WITH_PERFORMER,
 } from "@/Constants";
-import { PortfolioItem } from "./types";
+import type { PortfolioItem } from "./types";
 
 // Portfolio data now uses translation keys instead of hardcoded text
 // These keys correspond to the portfolio.items section in locale files

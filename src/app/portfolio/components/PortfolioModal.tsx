@@ -58,6 +58,7 @@ export const PortfolioModal = ({ item, onClose }: PortfolioModalProps) => {
 						{/* Header */}
 						<div className="relative p-6 bg-gradient-to-br from-primary to-primary/90">
 							<button
+								type="button"
 								onClick={onClose}
 								className="absolute top-6 right-6 text-white hover:text-gold transition-colors duration-300 p-2 hover:bg-white/10 rounded-full group"
 							>
@@ -115,22 +116,22 @@ export const PortfolioModal = ({ item, onClose }: PortfolioModalProps) => {
 							>
 								<div className="relative rounded-xl overflow-hidden group">
 									{item.type === "video" || item.type === "livestream" ? (
-										<div className="aspect-video bg-neutralBg flex items-center justify-center rounded-xl border-2 border-dashed border-primary/30">
-											<div className="text-center">
-												<div className="bg-primary/10 p-4 rounded-full mb-4 mx-auto w-fit">
-													<Play className="w-16 h-16 text-primary" />
-												</div>
-												<p className="text-primary font-medium text-lg">
-													{t("modal.videoPreview")}
-												</p>
-												<p className="text-sm text-gray-500">
-													{t("modal.clickToPlay")} {item.type}
-												</p>
-											</div>
-										</div>
+										<video
+											className="aspect-video bg-black rounded-xl border-2 border-primary/30 w-full"
+											controls
+											muted
+											autoPlay
+											poster={item.thumbnail || PLACEHOLDER_SVG}
+										>
+											<source
+												src="/assets/ramadan.mp4"
+												type="video/mp4"
+											/>
+											{t("modal.videoNotSupported")}
+										</video>
 									) : (
-										<Image
-											fill
+										<img
+											loading="lazy"
 											src={item.fullImage || item.thumbnail || PLACEHOLDER_SVG}
 											alt={item.title}
 											className="w-full h-auto rounded-xl group-hover:scale-105 transition-transform duration-500"
@@ -198,7 +199,7 @@ export const PortfolioModal = ({ item, onClose }: PortfolioModalProps) => {
 									<div className="grid grid-cols-1 gap-3">
 										{item.services.map((service, idx) => (
 											<motion.div
-												key={idx}
+												key={service}
 												className="flex items-center gap-3 p-3 bg-neutralBg rounded-lg border border-primary/10 hover:border-primary/30 transition-colors duration-200"
 												initial={{ opacity: 0, x: -10 }}
 												animate={{ opacity: 1, x: 0 }}
@@ -222,7 +223,7 @@ export const PortfolioModal = ({ item, onClose }: PortfolioModalProps) => {
 									<div className="flex flex-wrap gap-2">
 										{item.tags.map((tag, idx) => (
 											<motion.div
-												key={idx}
+												key={tag}
 												initial={{ opacity: 0, scale: 0.8 }}
 												animate={{ opacity: 1, scale: 1 }}
 												transition={{ delay: 0.7 + idx * 0.05 }}
