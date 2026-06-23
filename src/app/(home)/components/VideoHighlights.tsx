@@ -1,16 +1,29 @@
 "use client";
 
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Pagination, Autoplay } from "swiper/modules";
-import { Play } from "lucide-react";
+import { Navigation, Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 import {
+  conference1,
+  conference1_img,
+  corporate1,
+  corporate1_img,
+  employee1,
+  employee1_img,
+  Exhibitions1,
+  Exhibitions1_img,
+  festival1,
+  festival1_img,
   FUTURE_INVESTMENT_INITIATIVE_CONFERENCE_WITH_SPEAK,
   INTERNATIONAL_BOOK_FAIR_WITH_VISITORS_AND_DISPLAYS,
+  national1,
+  national1_img,
+  opening1,
+  opening1_img,
   PLACEHOLDER_SVG,
   QIDDIYA_PROJECT_OPENING_CEREMONY_WITH_FIREWORKS,
   RIYADH_SEASON_FESTIVAL_WITH_LIGHTS_AND_ENTERTAINME,
@@ -18,55 +31,79 @@ import {
 import { useLocale, useTranslation } from "@/hooks/useTranslation";
 
 const VideoHighlights = () => {
-  const {t} = useTranslation();
-  const { locale } = useLocale()
+  const { t } = useTranslation();
+  const { locale } = useLocale();
   const videoRefs = useRef([]);
+  const [activeIndex, setActiveIndex] = useState(0);
 
   const videos = [
     {
       id: 1,
-      title: t("videoHighlights.videos.riyadhSeason.title"),
-      thumbnail: RIYADH_SEASON_FESTIVAL_WITH_LIGHTS_AND_ENTERTAINME,
-      videoUrl: "https://example.com/video1.mp4",
-      duration: "2:30",
+      title: t("videoHighlights.videos.Exhibitions.title"),
+      thumbnail: Exhibitions1_img,
+      videoUrl: Exhibitions1,
     },
     {
       id: 2,
-      title: t("videoHighlights.videos.futureInvestment.title"),
-      thumbnail: FUTURE_INVESTMENT_INITIATIVE_CONFERENCE_WITH_SPEAK,
-      videoUrl: "https://example.com/video2.mp4",
-      duration: "3:15",
+      title: t("videoHighlights.videos.employee.title"),
+      thumbnail:  employee1_img ,
+      videoUrl:employee1 ,
     },
     {
       id: 3,
-      title: t("videoHighlights.videos.bookFair.title"),
-      thumbnail: INTERNATIONAL_BOOK_FAIR_WITH_VISITORS_AND_DISPLAYS,
-      videoUrl: "https://example.com/video3.mp4",
-      duration: "1:45",
+      title: t("videoHighlights.videos.corporate.title"),
+      thumbnail: corporate1_img,
+      videoUrl: corporate1,
     },
     {
       id: 4,
-      title: t("videoHighlights.videos.qiddiyaOpening.title"),
-      thumbnail: QIDDIYA_PROJECT_OPENING_CEREMONY_WITH_FIREWORKS,
-      videoUrl: "https://example.com/video4.mp4",
-      duration: "4:20",
+      title: t("videoHighlights.videos.conference.title"),
+      thumbnail: conference1_img,
+      videoUrl: conference1,
+    },
+    {
+      id: 5,
+      title: t("videoHighlights.videos.openings.title"),
+      thumbnail: opening1_img,
+      videoUrl: opening1,
+    },
+    {
+      id: 6,
+      title: t("videoHighlights.videos.national.title"),
+      thumbnail: national1_img,
+      videoUrl: national1,
+    },
+    {
+      id: 7,
+      title: t("videoHighlights.videos.festival.title"),
+      thumbnail: festival1_img,
+      videoUrl: festival1,
     },
   ];
 
-  const handleVideoPlay = (index) => {
-    const video = videoRefs.current[index];
-    if (video) {
-      if (video.paused) {
-        video.play();
-      } else {
-        video.pause();
+  const handleSlideChange = (swiper) => {
+    const newIndex = swiper.realIndex;
+    setActiveIndex(newIndex);
+
+    // وقف كل الفيديوهات
+    videoRefs.current.forEach((v) => {
+      if (v) {
+        v.pause();
+        v.currentTime = 0;
       }
+    });
+
+    // شغل الفيديو الجديد
+    const currentVideo = videoRefs.current[newIndex];
+    if (currentVideo) {
+      currentVideo.play().catch(() => {});
     }
   };
 
   return (
     <section className="section-padding bg-white">
       <div className="container-custom">
+        {/* العنوان */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -82,6 +119,7 @@ const VideoHighlights = () => {
           </p>
         </motion.div>
 
+        {/* الـ Swiper */}
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -89,9 +127,10 @@ const VideoHighlights = () => {
           transition={{ duration: 0.8, delay: 0.2 }}
         >
           <Swiper
-            modules={[Navigation, Pagination, Autoplay]}
+            modules={[Navigation, Pagination]}
             spaceBetween={30}
             slidesPerView={1}
+            centeredSlides={true}
             navigation={{
               nextEl: ".swiper-button-next-custom",
               prevEl: ".swiper-button-prev-custom",
@@ -100,77 +139,52 @@ const VideoHighlights = () => {
               clickable: true,
               dynamicBullets: true,
             }}
-            autoplay={{
-              delay: 5000,
-              disableOnInteraction: false,
-            }}
             breakpoints={{
               640: {
-                slidesPerView: 2,
+                slidesPerView: 1.2,
+                centeredSlides: true,
               },
               1024: {
-                slidesPerView: 3,
+                slidesPerView: 2.5,
+                centeredSlides: true,
               },
             }}
             className="video-highlights-swiper"
             dir={locale || "ltr"}
+            onSlideChange={handleSlideChange}
+            onInit={handleSlideChange}
           >
             {videos.map((video, index) => (
               <SwiperSlide key={video.id}>
-                <div className="relative group mb-5 cursor-pointer rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300">
+                <div
+                  className={`relative mb-5 rounded-xl overflow-hidden shadow-lg transition-all duration-500 ${
+                    index === activeIndex ? "scale-105 z-20" : "scale-90 opacity-70"
+                  }`}
+                >
                   <div className="aspect-video relative overflow-hidden">
-                    <img
-                      src={video.thumbnail || PLACEHOLDER_SVG}
-                      alt={video.title}
-                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                    />
-
-                    {/* Video Element (hidden, for future implementation) */}
+                    {/* الفيديو */}
                     <video
                       ref={(el) => (videoRefs.current[index] = el)}
-                      className="absolute inset-0 w-full h-full object-cover opacity-0"
+                      className="absolute inset-0 w-full h-full object-cover"
                       muted
                       loop
                       preload="none"
+                      poster={video.thumbnail || PLACEHOLDER_SVG}
                     >
                       <source src={video.videoUrl} type="video/mp4" />
                     </video>
-
-                    {/* Overlay */}
-                    <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all duration-300">
-                      {/* Play Button */}
-                      <div
-                        className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"
-                        onClick={() => handleVideoPlay(index)}
-                      >
-                        <motion.div
-                          whileHover={{ scale: 1.1 }}
-                          whileTap={{ scale: 0.9 }}
-                          className="w-16 h-16 bg-white/90 rounded-full flex items-center justify-center shadow-lg"
-                        >
-                          <Play size={24} className="text-primary" />
-                        </motion.div>
-                      </div>
-
-                      {/* Duration */}
-                      <div className="absolute bottom-4 right-4 bg-black/70 text-white px-2 py-1 rounded text-sm">
-                        {video.duration}
-                      </div>
-                    </div>
                   </div>
 
-                  {/* Video Info */}
-                  <div className="p-4 bg-white">
-                    <h3 className="font-bold text-primary group-hover:text-action transition-colors duration-300">
-                      {video.title}
-                    </h3>
+                  {/* العنوان */}
+                  <div className="p-4 bg-white text-center">
+                    <h3 className="font-bold text-primary">{video.title}</h3>
                   </div>
                 </div>
               </SwiperSlide>
             ))}
           </Swiper>
 
-          {/* Custom Navigation Buttons */}
+          {/* أزرار التنقل */}
           <div dir="ltr" className="flex justify-center mt-8 gap-x-4">
             <button className="swiper-button-prev-custom w-12 h-12 bg-primary hover:bg-action text-white rounded-full flex items-center justify-center transition-colors duration-300">
               <svg

@@ -60,7 +60,7 @@ export const PortfolioCard = ({ item, index, viewMode, onClick }: PortfolioCardP
           } overflow-hidden`}>
             <img
               src={item.thumbnail || PLACEHOLDER_SVG}
-              alt={item.title}
+              alt={t(`items.${item.title}.title`)}
               className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
             />
             
@@ -92,21 +92,21 @@ export const PortfolioCard = ({ item, index, viewMode, onClick }: PortfolioCardP
         <CardContent className="p-6 flex-1 flex flex-col">
           <div className="mb-4 flex-1">
             <h3 className="text-xl font-bold text-primary mb-2 line-clamp-2 group-hover:text-action transition-colors duration-300 min-h-[3.5rem]">
-              {item.title}
+             {t(`items.${item.title}.title`)}
             </h3>
             <p className="text-gray-600 text-sm line-clamp-3 leading-relaxed min-h-[4rem]">
-              {item.description}
+               {t(`items.${item.title}.description`)}
             </p>
           </div>
 
           <div className="space-y-3 text-sm text-gray-500 mb-4">
             <div className="flex items-center gap-2">
               <Calendar className="w-4 h-4 text-gold" />
-              <span>{item.date}</span>
+              <span>{t(`items.${item.title}.date`)}</span>
             </div>
             <div className="flex items-center gap-2">
               <MapPin className="w-4 h-4 text-gold" />
-              <span className="line-clamp-1">{item.location}</span>
+              <span className="line-clamp-1">{t(`items.${item.title}.location`)}</span>
             </div>
             {item.attendees && (
               <div className="flex items-center gap-2">
@@ -125,7 +125,7 @@ export const PortfolioCard = ({ item, index, viewMode, onClick }: PortfolioCardP
                 className="text-xs border-primary/30 text-primary hover:bg-primary/10 transition-colors duration-200"
               >
                 <span className="mr-1">{getServiceIcon(service)}</span>
-                {service}
+                {t(`items.${item.title}.services.s${idx}`)}
               </Badge>
             ))}
             {item.services.length > 2 && (

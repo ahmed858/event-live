@@ -1,3 +1,4 @@
+
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
@@ -108,7 +109,7 @@ const Navbar = () => {
 						</motion.a>
 
 						<motion.a
-							href="mailto:eventliveksa@gmail.com"
+							href="mailto:eventliveksa2@gmail.com"
 							initial={{ opacity: 0, x: 20 }}
 							animate={{ opacity: 1, x: 0 }}
 							transition={{ delay: 0.1 }}
@@ -119,7 +120,7 @@ const Navbar = () => {
 							}`}
 						>
 							<Mail size={16} />
-							<span className="hidden xl:inline">eventliveksa@gmail.com</span>
+							<span className="hidden xl:inline">eventliveksa2@gmail.com</span>
 						</motion.a>
 					</div>
 
@@ -158,6 +159,7 @@ const Navbar = () => {
 									label: t("nav.portfolio"),
 								},
 								{ key: "faq", href: "/faq", label: t("nav.faq") },
+								  { key: "about", href: "/about", label: t("nav.about") }, 
 							].map((item, index) => {
 								const isActive = pathname === item.href;
 								return (

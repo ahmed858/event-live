@@ -5,7 +5,8 @@
 		"services": "Services",
 		"portfolio": "Portfolio",
 		"process": "Process",
-		"contact": "Contact"
+		"contact": "Contact",
+		 "about": "About"
 	},
 	"hero": {
 		"backgroundAlt": "Professional photography and lighting equipment setup",
@@ -116,6 +117,9 @@
 			"corporate": "Corporate",
 			"realestate": "Real Estate",
 			"nationalevents": "National Events"
+			,
+      "employees":"Employees' outing",
+      "openings":"openings"
 		},
 		"loading": {
 			"title": "Loading Portfolio",
@@ -150,6 +154,30 @@
 				"services": ["Photography", "Videography", "Live Streaming"],
 				"description": "Comprehensive documentation of the largest book fair in the region, featuring author sessions, cultural events, and visitor interactions."
 			},
+			 "exhibitions1":  {
+       "title": "معرض الزراعة",
+        "location": "الرياض",
+        "date": "فبراير 2024",
+        "client": "وزارة الزراعة",
+        "services": ["التصوير الفوتوغرافي", "التصوير السينمائي"],
+        "description": "احتفال ثقافي سعودي تقليدي يعرض التراث والحرف اليدوية والعروض التي تمثل مناطق مختلفة من المملكة."
+      },
+       "exhibitions2":  {
+       "title": "معرض الهكرز",
+        "location": "الرياض",
+        "date": "يناير 2024",
+        "client": "وزارة الاتصالات",
+        "services": ["التصوير الفوتوغرافي", "التصوير السينمائي"],
+        "description": "احتفال ثقافي سعودي تقليدي يعرض التراث والحرف اليدوية والعروض التي تمثل مناطق مختلفة من المملكة."
+      },
+        "exhibitions3":  {
+       "title": "معرض شركة المياة",
+        "location": "الرياض",
+        "date": "يناير 2024",
+        "client": "وزارة الاتصالات",
+        "services": ["التصوير الفوتوغرافي", "التصوير السينمائي"],
+        "description": "احتفال ثقافي سعودي تقليدي يعرض التراث والحرف اليدوية والعروض التي تمثل مناطق مختلفة من المملكة."
+      },
 			"culturalFestival": {
 				"title": "Janadriyah Cultural Festival",
 				"location": "Janadriyah Heritage Village",
@@ -369,18 +397,27 @@
 		"title": "Our Video Highlights",
 		"description": "Watch selected clips from our best visual productions for various events",
 		"videos": {
-			"riyadhSeason": {
-				"title": "Riyadh Season Festival"
+			"Exhibitions": {
+				"title": "Agriculture Exhibition"
 			},
-			"futureInvestment": {
-				"title": "Future Investment Initiative Conference"
+			"employee": {
+				"title": "Employees' outing"
 			},
-			"bookFair": {
-				"title": "International Book Fair"
+			"corporate": {
+				"title": "corporates"
 			},
-			"qiddiyaOpening": {
-				"title": "Qiddiya Project Opening Ceremony"
-			}
+			"conference": {
+				"title": "Mining Conference"
+			},
+			"national": {
+				"title": "Bank Aljazira Capital"
+			},
+			"festival": {
+				"title": "Golf Festival"
+			} ,
+      "openings":{
+        "title":"Garden Light Restaurant"
+      }
 		}
 	},
 	"testimonials": {

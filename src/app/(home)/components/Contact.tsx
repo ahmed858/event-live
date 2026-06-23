@@ -376,29 +376,32 @@ const Contact = () => {
                 </p>
               </div>
 
-              <motion.button
-                type="submit"
-                disabled={isSubmitting}
-                whileHover={{ scale: 1.02 }}
-                whileTap={{ scale: 0.98 }}
-                className={`w-full py-3 sm:py-4 rounded-lg font-bold text-white transition-all duration-300 flex items-center justify-center space-x-2 space-x-reverse touch-manipulation text-sm sm:text-base ${
-                  isSubmitting
-                    ? "bg-gray-400 cursor-not-allowed"
-                    : "bg-gold hover:bg-gold/90"
-                }`}
-              >
-                {isSubmitting ? (
-                  <>
-                    <div className="w-4 h-4 sm:w-5 sm:h-5 border-2 border-white border-t-transparent rounded-full animate-spin"></div>
-                    <span>{t("contact.form.submitting")}</span>
-                  </>
-                ) : (
-                  <>
-                    <Send size={18} className="sm:w-5 sm:h-5" />
-                    <span>{t("contact.form.submit")}</span>
-                  </>
-                )}
-              </motion.button>
+        <motion.button
+  type="button"
+  whileHover={{ scale: 1.02 }}
+  whileTap={{ scale: 0.98 }}
+  className="w-full py-3 sm:py-4 rounded-lg font-bold text-white transition-all duration-300 flex items-center justify-center space-x-2 space-x-reverse touch-manipulation text-sm sm:text-base bg-gold hover:bg-gold/90"
+  onClick={() => {
+    const subject = encodeURIComponent("طلب جديد من الموقع");
+    const body = encodeURIComponent(
+      `الاسم: ${formData.name}
+الايميل: ${formData.email}
+الجوال: ${formData.phone}
+نوع الفعالية: ${formData.eventType}
+تاريخ الفعالية: ${formData.eventDate}
+تفاصيل الطلب: ${formData.details}`
+    );
+
+    // رابط Gmail
+    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=eventliveksa@gmail.com&su=${subject}&body=${body}`;
+
+    window.open(gmailUrl, "_blank"); // يفتح Gmail في تبويب جديد
+  }}
+>
+  <Send size={18} className="sm:w-5 sm:h-5" />
+  <span>{t("contact.form.submit")}</span>
+</motion.button>
+
             </form>
             {/* Closing tag for motion.div added below */}
           </motion.div>

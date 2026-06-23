@@ -6,12 +6,10 @@ import {
 	Camera,
 	MapPin,
 	Monitor,
-	Play,
 	Users,
 	Video,
 	X,
 } from "lucide-react";
-import Image from "next/image";
 import { PLACEHOLDER_SVG } from "@/Constants";
 import { Badge } from "@/components/ui/badge";
 import { useTranslation } from "@/hooks/useTranslation";
@@ -75,7 +73,7 @@ export const PortfolioModal = ({ item, onClose }: PortfolioModalProps) => {
 									animate={{ opacity: 1, x: 0 }}
 									transition={{ delay: 0.2 }}
 								>
-									{item.title}
+									  {t(`items.${item.title}.title`)}
 								</motion.h2>
 								<motion.div
 									className="flex items-center gap-3"
@@ -88,10 +86,10 @@ export const PortfolioModal = ({ item, onClose }: PortfolioModalProps) => {
 											item.category === "Festivals"
 												? "bg-action"
 												: item.category === "Corporate"
-													? "bg-primary"
-													: item.category === "Real Estate"
-														? "bg-gold"
-														: "bg-actionAlt"
+												? "bg-primary"
+												: item.category === "Real Estate"
+												? "bg-gold"
+												: "bg-actionAlt"
 										} text-white border-0`}
 									>
 										{item.category}
@@ -106,7 +104,7 @@ export const PortfolioModal = ({ item, onClose }: PortfolioModalProps) => {
 						</div>
 
 						{/* Content */}
-						<div className="grid md:grid-cols-2 gap-8 p-6">
+						<div className="p-6 space-y-8">
 							{/* Media */}
 							<motion.div
 								className="space-y-4"
@@ -123,10 +121,7 @@ export const PortfolioModal = ({ item, onClose }: PortfolioModalProps) => {
 											autoPlay
 											poster={item.thumbnail || PLACEHOLDER_SVG}
 										>
-											<source
-												src={item.src}
-												type="video/mp4"
-											/>
+											<source src={item.src} type="video/mp4" />
 											{t("modal.videoNotSupported")}
 										</video>
 									) : (
@@ -152,19 +147,20 @@ export const PortfolioModal = ({ item, onClose }: PortfolioModalProps) => {
 										📋 {t("modal.projectDetails")}
 									</h3>
 									<p className="text-gray-600 leading-relaxed text-base">
-										{item.description}
+										{t(`items.${item.title}.description`)}
 									</p>
 								</div>
 
-								<div className="grid grid-cols-1 gap-4">
+								<div className="grid grid-cols-1 md:grid-cols-3 gap-4">
 									<div className="bg-neutralBg p-4 rounded-lg">
 										<div className="flex items-center gap-2 text-sm text-gray-500 mb-2">
 											<Calendar className="w-4 h-4 text-gold" />
 											<span className="font-medium">
 												{t("modal.eventDate")}
+												
 											</span>
 										</div>
-										<p className="font-semibold text-primary">{item.date}</p>
+										<p className="font-semibold text-primary">{t(`items.${item.title}.date`)}</p>
 									</div>
 
 									<div className="bg-neutralBg p-4 rounded-lg">
@@ -209,7 +205,7 @@ export const PortfolioModal = ({ item, onClose }: PortfolioModalProps) => {
 													{getServiceIcon(service)}
 												</div>
 												<span className="font-medium text-primary">
-													{service}
+													{t(`items.${item.title}.services.s${idx}`)}
 												</span>
 											</motion.div>
 										))}

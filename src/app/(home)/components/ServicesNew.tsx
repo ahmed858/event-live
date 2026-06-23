@@ -13,7 +13,7 @@ export function ServicesNew() {
 			content: (
 				<Image
 					fill
-					src="/assets/international-book-fair-with-visitors-and-displays.jpg"
+					src="/assets/DSC_3708.jpg"
 					className="h-full w-full object-cover"
 					alt="Exhibitions"
 				/>
@@ -25,7 +25,7 @@ export function ServicesNew() {
 			content: (
 				<Image
 					fill
-					src="/assets/traditional-saudi-cultural-festival-with-performer.jpg"
+					src="/assets/IMG_1042.jpg"
 					className="h-full w-full object-cover"
 					alt="Festivals"
 				/>
@@ -37,7 +37,7 @@ export function ServicesNew() {
 			content: (
 				<Image
 					fill
-					src="/assets/qiddiya-project-opening-ceremony-with-fireworks.jpg"
+					src="/assets/تاسيس.png"
 					className="h-full w-full object-cover"
 					alt="National Events"
 				/>
@@ -49,7 +49,7 @@ export function ServicesNew() {
 			content: (
 				<Image
 					fill
-					src="/assets/corporate-event-opening-ceremony-with-executives-a.jpg"
+					src="/assets/افتتحيات.png"
 					className="h-full w-full object-cover"
 					alt="Openings"
 				/>
@@ -61,7 +61,7 @@ export function ServicesNew() {
 			content: (
 				<Image
 					fill
-					src="/assets/professional-business-conference-with-speakers-and.jpg"
+					src="/assets/DSC_9411.jpg"
 					className="h-full w-full object-cover"
 					alt="Conferences"
 				/>
@@ -73,21 +73,9 @@ export function ServicesNew() {
 			content: (
 				<Image
 					fill
-					src="/assets/professional-business-conference-with-speakers-and.jpg"
+					src="/assets/شركات.png"
 					className="h-full w-full object-cover"
 					alt="Corporate"
-				/>
-			),
-		},
-		{
-			title: t("realestate.title"),
-			description: t("realestate.description"),
-			content: (
-				<Image
-					fill
-					src="/assets/modern-luxury-residential-development-aerial-photo.jpg"
-					className="h-full w-full object-cover"
-					alt="Real Estate"
 				/>
 			),
 		},
@@ -97,60 +85,14 @@ export function ServicesNew() {
 			content: (
 				<Image
 					fill
-					src="/assets/professional-book-fair-photography-with-visitors-a.jpg"
+					src="/assets/إعلانات.png"
 					className="h-full w-full object-cover"
 					alt="Advertising"
 				/>
 			),
-		},
-		{
-			title: t("location.title"),
-			description: t("location.description"),
-			content: (
-				<Image
-					fill
-					src="/assets/shopping-festival-with-colorful-decorations-and-cr.jpg"
-					className="h-full w-full object-cover"
-					alt="Location"
-				/>
-			),
-		},
-		{
-			title: t("photography.title"),
-			description: t("photography.description"),
-			content: (
-				<Image
-					fill
-					src="/assets/professional-event-photography-setup-with-cameras-.jpg"
-					className="h-full w-full object-cover"
-					alt="Photography"
-				/>
-			),
-		},
-		{
-			title: t("videography.title"),
-			description: t("videography.description"),
-			content: (
-				<Image
-					fill
-					src="/assets/professional-event-photography-setup-with-cameras-.jpg"
-					className="h-full w-full object-cover"
-					alt="Videography"
-				/>
-			),
-		},
-		{
-			title: t("livestream.title"),
-			description: t("livestream.description"),
-			content: (
-				<Image
-					fill
-					src="/assets/professional-event-photography-setup-with-cameras-.jpg"
-					className="h-full w-full object-cover"
-					alt="Livestream"
-				/>
-			),
-		},
+		}
+		
+		 
 	];
 	return (
 		<div className="w-full">

@@ -9,7 +9,7 @@ import {
   SelectContent, 
   SelectItem, 
   SelectTrigger, 
-  SelectValue 
+  SelectValue
 } from "@/components/ui/select";
 import { useTranslation } from "@/hooks/useTranslation";
 import { ViewMode, SortBy } from "../types";

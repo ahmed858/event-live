@@ -12,54 +12,122 @@ import {
   PROFESSIONAL_SAUDI_BUSINESSWOMAN_HEADSHOT,
   PROFESSIONAL_SAUDI_EXECUTIVE_HEADSHOT,
   PROFESSIONAL_SAUDI_WOMAN_EXECUTIVE_HEADSHOT,
+  client1 ,
+client2 ,
+client3 ,
+client4 ,
+client5 ,
+client6 ,
+client7 ,
+client8 ,
+client9 ,
+client10,
+client11,
+client12,
+client13,
+client14,
+client15,
+client16,
+client17,
+client18,
+client19,
+client20,
+client21,
+feedback1 ,
+feedback2 ,
+feedback3 ,
+feedback4 ,
+feedback5 ,
+feedback6 ,
+feedback7 ,
 } from "@/Constants";
 import { useTranslation } from "@/hooks/useTranslation";
 
 const Testimonials = () => {
   const {t} = useTranslation();
+const testimonials = [
+  {
+    id: 1,
+    name: t("testimonials.clients.ahmed.name"),
+    position: t("testimonials.clients.ahmed.position"),
+    content: t("testimonials.clients.ahmed.content"),
+    rating: 5,
+    avatar:  feedback1,
+  },
+  {
+    id: 2,
+    name: t("testimonials.clients.fatima.name"),
+    position: t("testimonials.clients.fatima.position"),
+    content: t("testimonials.clients.fatima.content"),
+    rating: 5,
+    avatar: feedback2,
+  },
+  {
+    id: 3,
+    name: t("testimonials.clients.khalid.name"),
+    position: t("testimonials.clients.khalid.position"),
+    content: t("testimonials.clients.khalid.content"),
+    rating: 5,
+    avatar: feedback3,
+  },
+  {
+    id: 4,
+    name: t("testimonials.clients.nora.name"),
+    position: t("testimonials.clients.nora.position"),
+    content: t("testimonials.clients.nora.content"),
+    rating: 5,
+    avatar: feedback4,
+  },
+  {
+    id: 5,
+    name: t("testimonials.clients.sara.name"),
+    position: t("testimonials.clients.sara.position"),
+    content: t("testimonials.clients.sara.content"),
+    rating: 5,
+    avatar: feedback5,
+  },
+  {
+    id: 6,
+    name: t("testimonials.clients.ali.name"),
+    position: t("testimonials.clients.ali.position"),
+    content: t("testimonials.clients.ali.content"),
+    rating: 5,
+    avatar: feedback6,
+  },
+  {
+    id: 7,
+    name: t("testimonials.clients.mona.name"),
+    position: t("testimonials.clients.mona.position"),
+    content: t("testimonials.clients.mona.content"),
+    rating: 5,
+    avatar: feedback7,
+  },
+];
 
-  const testimonials = [
-    {
-      id: 1,
-      name: t("testimonials.clients.ahmed.name"),
-      position: t("testimonials.clients.ahmed.position"),
-      content: t("testimonials.clients.ahmed.content"),
-      rating: 5,
-      avatar: PROFESSIONAL_SAUDI_BUSINESSMAN_HEADSHOT,
-    },
-    {
-      id: 2,
-      name: t("testimonials.clients.fatima.name"),
-      position: t("testimonials.clients.fatima.position"),
-      content: t("testimonials.clients.fatima.content"),
-      rating: 5,
-      avatar: PROFESSIONAL_SAUDI_BUSINESSWOMAN_HEADSHOT,
-    },
-    {
-      id: 3,
-      name: t("testimonials.clients.khalid.name"),
-      position: t("testimonials.clients.khalid.position"),
-      content: t("testimonials.clients.khalid.content"),
-      rating: 5,
-      avatar: PROFESSIONAL_SAUDI_EXECUTIVE_HEADSHOT,
-    },
-    {
-      id: 4,
-      name: t("testimonials.clients.nora.name"),
-      position: t("testimonials.clients.nora.position"),
-      content: t("testimonials.clients.nora.content"),
-      rating: 5,
-      avatar: PROFESSIONAL_SAUDI_WOMAN_EXECUTIVE_HEADSHOT,
-    },
-  ];
 
   const clients = [
-    { name: "أرامكو", logo: "/placeholder.svg?height=60&width=120" },
-    { name: "سابك", logo: "/placeholder.svg?height=60&width=120" },
-    { name: "وزارة الثقافة", logo: "/placeholder.svg?height=60&width=120" },
-    { name: "هيئة الترفيه", logo: "/placeholder.svg?height=60&width=120" },
-    { name: "نيوم", logo: "/placeholder.svg?height=60&width=120" },
-    { name: "القدية", logo: "/placeholder.svg?height=60&width=120" },
+         {name:"1 ", logo: client1  }, 
+         {name:"2 ", logo: client2  }, 
+         {name:"3 ", logo: client3  }, 
+         {name:"4 ", logo: client4  }, 
+         {name:"5 ", logo: client5  }, 
+         {name:"6 ", logo: client6  }, 
+         {name:"7 ", logo: client7  }, 
+         {name:"8 ", logo: client8  }, 
+         {name:"9 ", logo: client9  }, 
+         {name:"10", logo: client10 }, 
+         {name:"11", logo: client11 }, 
+         {name:"12", logo: client12 }, 
+         {name:"13", logo: client13 }, 
+         {name:"14", logo: client14 }, 
+         {name:"15", logo: client15 }, 
+         {name:"16", logo: client16 }, 
+         {name:"17", logo: client17 }, 
+         {name:"18", logo: client18 }, 
+         {name:"19", logo: client19 }, 
+         {name:"20", logo: client20 }, 
+         {name:"21", logo: client21 }
+     
   ];
 
   const renderStars = (rating) => {
@@ -76,21 +144,7 @@ const Testimonials = () => {
     <section className="section-padding bg-neutralBg">
       <div className="container-custom">
         {/* Testimonials Section */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8 }}
-          className="text-center mb-16"
-        >
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-6">
-            {t("testimonials.title")}
-          </h2>
-          <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            {t("testimonials.description")}
-          </p>
-        </motion.div>
-
+         
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -130,38 +184,12 @@ const Testimonials = () => {
                   className="bg-white rounded-xl p-6 shadow-lg mb-5 hover:shadow-xl transition-all duration-300 flex flex-col justify-between h-full w-full"
                   style={{ height: "100%" }}
                 >
-                  {/* Quote Icon */}
-                  <div className="space-y-4">
-                    <Quote size={32} className="text-gold" />
-
-                    {/* Content */}
-                    <p className="text-gray-600 leading-relaxed text-right">
-                      "{testimonial.content}"
-                    </p>
-                  </div>
-
-                  {/* Author */}
-                  <div className="space-y-4">
-                    {/* Rating */}
-                    <div className="flex justify-end">
-                      {renderStars(testimonial.rating)}
-                    </div>
-                    <div className="flex items-center justify-end gap-4">
-                      <div className="text-right mr-4">
-                        <h4 className="font-bold text-primary">
-                          {testimonial.name}
-                        </h4>
-                        <p className="text-sm text-gray-500">
-                          {testimonial.position}
-                        </p>
-                      </div>
-                      <img
-                        src={testimonial.avatar || PLACEHOLDER_SVG}
-                        alt={testimonial.name}
-                        className="w-12 h-12 rounded-full object-cover"
-                      />
-                    </div>
-                  </div>
+                  
+                         <img
+                  src={testimonial.avatar} // أو أي feedback ثانية
+                  alt={"testimonial"+testimonial.id}
+                  className="w-full h-auto object-contain"
+/>
                 </motion.div>
               </SwiperSlide>
             ))}
@@ -180,7 +208,7 @@ const Testimonials = () => {
             {t("testimonials.clients.title")}
           </h3>
 
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center">
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5  items-center">
             {clients.map((client, index) => (
               <motion.div
                 key={index}
@@ -189,19 +217,20 @@ const Testimonials = () => {
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 whileHover={{ scale: 1.1 }}
-                className="grayscale hover:grayscale-0 transition-all duration-300"
+                className=" hover:grayscale-0 transition-all duration-300"
               >
                 <img
                   src={client.logo || PLACEHOLDER_SVG}
                   alt={client.name}
-                  className="w-full h-12 object-contain"
+                  className="w-full h-30 object-contain"
                 />
               </motion.div>
             ))}
           </div>
 
           {/* Location Info */}
-          <motion.div
+          
+          {/*<motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -214,7 +243,7 @@ const Testimonials = () => {
             <p className="text-gray-600">
               {t("testimonials.location.description")}
             </p>
-          </motion.div>
+          </motion.div>*/}
         </motion.div>
       </div>
     </section>

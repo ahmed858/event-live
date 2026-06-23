@@ -1,7 +1,7 @@
 import React from "react";
 
 export default function WhatsIcon() {
-  const phoneNumber = "966553209167"; // رقمك الدولي بدون +
+  const phoneNumber = "9660536753679"; // رقمك الدولي بدون +
   const message = "مرحبا، محتاج استفسار";
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 

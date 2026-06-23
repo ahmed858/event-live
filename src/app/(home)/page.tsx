@@ -2,6 +2,7 @@ import {
 	Contact,
 	Hero,
 	Process,
+	Services,
 	Testimonials,
 	VideoHighlights,
 } from "./components";
@@ -11,9 +12,10 @@ export default function Home() {
 	return (
 		<>
 			<Hero />
-			<ServicesNew />
-			<Process />
+			{/* <ServicesNew /> */}
+			<Services />
 			<VideoHighlights />
+			<Process />
 			<Testimonials />
 			<Contact />
 		</>

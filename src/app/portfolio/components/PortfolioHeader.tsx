@@ -13,8 +13,8 @@ export const PortfolioHeader = () => {
   return (
     <section className="relative py-20 md:py-32 bg-gradient-to-br from-primary via-primary/95 to-primary/80 overflow-hidden min-h-screen flex flex-col justify-center">
       {/* Background Pattern */}
-      <div className="absolute inset-0 bg-[url('/assets/professional-business-conference-with-speakers-and.jpg')] bg-cover bg-center opacity-10" />
-      <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-transparent to-primary/50" />
+      <div className="absolute inset-0 bg-[url('/assets/images/portfolio_img.png')] bg-cover bg-center opacity-50" />
+      {/* <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-transparent to-primary/50" /> */}
       
       <div className="container-custom relative z-10">
         <motion.div

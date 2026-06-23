@@ -3,12 +3,17 @@
 import { motion } from "framer-motion";
 import { ArrowLeft, Play } from "lucide-react";
 import Image from "next/image";
-import { PROFESSIONAL_EVENT_PHOTOGRAPHY_SETUP_WITH_CAMERAS } from "@/Constants";
+import { alraJhi_video, PROFESSIONAL_EVENT_PHOTOGRAPHY_SETUP_WITH_CAMERAS, video2 } from "@/Constants";
 import CountUp from "@/components/ui/count-up";
 import { useTranslation } from "@/hooks/useTranslation";
+import { useRef, useEffect } from "react";
+
+
 
 export default function Hero() {
 	const { t } = useTranslation();
+ const videoRef = useRef<HTMLVideoElement>(null);
+
 
 	const containerVariants = {
 		visible: () => ({
@@ -32,18 +37,35 @@ export default function Hero() {
 		}),
 		invisible: () => ({ opacity: 0, y: 30 }),
 	};
-
+	
+  useEffect(() => {
+    if (videoRef.current) {
+      videoRef.current.playbackRate = 0.5; // شغّل الفيديو بسرعة نص
+    }
+  }, []);
 	return (
 		<section className="relative sm:min-h-screen flex items-center justify-center overflow-hidden">
-			{/* Background Video/Image */}
+			{/* Background Video */}
 			<div className="absolute inset-0 z-0 w-full h-full">
-				<div className="absolute inset-0 bg-gradient-to-br from-[#0A1D37]/90 via-[#0A1D37]/80 to-[#0A1D37]/70 z-10 w-full h-full"></div>
-				<Image
-					fill
-					src={PROFESSIONAL_EVENT_PHOTOGRAPHY_SETUP_WITH_CAMERAS}
-					alt={t("hero.backgroundAlt")}
+				<div className="absolute inset-0 bg-gradient-to-br from-[#0A1D37]/60 via-[#0A1D37]/50 to-[#0A1D37]/40 z-10 w-full h-full"></div>
+
+				{/* <video
 					className="w-full h-full object-cover"
-				/>
+					autoPlay
+					loop
+					muted
+					playsInline
+					ref = {videoRef}
+				>
+					<source src={video2} type="video/mp4" />
+					Your browser does not support the video tag.
+				</video> */}
+			 <img
+			className="w-full h-full object-cover"
+			src="/assets/images/hero_img_.png"
+			alt="Background Image"
+			/>
+
 			</div>
 			<div className="relative z-20 xl:max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-14 sm:py-16 md:py-20">
 				<motion.div
@@ -78,32 +100,41 @@ export default function Hero() {
 						className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center px-4"
 					>
 						<motion.button
-							whileHover={{ scale: 1.05 }}
-							whileTap={{ scale: 0.95 }}
-							className="w-full sm:w-auto bg-gold hover:bg-gold/90 text-[#0A1D37] px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg font-medium transition-all duration-300 transform hover:scale-105 flex items-center justify-center gap-x-2 space-x-reverse group shadow-lg touch-manipulation"
-						>
-							<span className="text-sm sm:text-base">
-								{t("hero.cta.quote")}
-							</span>
-							<ArrowLeft
-								size={18}
-								className="group-hover:translate-x-1 transition-transform duration-300"
-							/>
-						</motion.button>
+ whileHover={{ scale: 1.05 }}
+	whileTap={{ scale: 0.95 }}
+	className="w-full sm:w-auto border-2 border-gold text-gold hover:bg-gold hover:text-[#0A1D37] px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg font-medium transition-all duration-300 flex items-center justify-center gap-x-2 space-x-reverse group shadow-lg touch-manipulation"
+	 onClick={() => {
+    const section = document.getElementById("contact");
+    section?.scrollIntoView({ behavior: "smooth" });
+  }}
+>
+  <span className="text-sm sm:text-base">
+    {t("hero.cta.quote")}
+  </span>
+  <ArrowLeft
+    size={18}
+    className="group-hover:translate-x-1 transition-transform duration-300"
+  />
+</motion.button>
 
-						<motion.button
-							whileHover={{ scale: 1.05 }}
-							whileTap={{ scale: 0.95 }}
-							className="w-full sm:w-auto border-2 border-gold text-gold hover:bg-gold hover:text-[#0A1D37] px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg font-medium transition-all duration-300 flex items-center justify-center gap-x-2 space-x-reverse group shadow-lg touch-manipulation"
-						>
-							<Play
-								size={18}
-								className="group-hover:scale-110 transition-transform duration-300"
-							/>
-							<span className="text-sm sm:text-base">
-								{t("hero.cta.portfolio")}
-							</span>
-						</motion.button>
+	<motion.button
+	  whileHover={{ scale: 1.05 }}
+  whileTap={{ scale: 0.95 }}
+  className="w-full sm:w-auto bg-gold hover:bg-gold/90 text-[#0A1D37] px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg font-medium transition-all duration-300 transform hover:scale-105 flex items-center justify-center gap-x-2 space-x-reverse group shadow-lg touch-manipulation"
+  
+	onClick={() => {
+		window.location.href = "/portfolio"; // يوديه على صفحة البورتفوليو
+	}}
+	>
+	<Play
+		size={18}
+		className="group-hover:scale-110 transition-transform duration-300"
+	/>
+	<span className="text-sm sm:text-base">
+		{t("hero.cta.portfolio")}
+	</span>
+	</motion.button>
+
 					</motion.div>
 
 					{/* Stats */}
